@@ -1,6 +1,6 @@
 # 📚Documentacion📚
 
-# [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
+## [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
 
 ## 📋Propuesta del sistema📋
 
@@ -32,6 +32,5 @@
     - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
     - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
     - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
-
 - [Admnistracion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administracion)
 - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#extras)
