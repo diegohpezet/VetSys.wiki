@@ -1,8 +1,8 @@
 # 📚Documentacion📚
 
-## [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
+# [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
 
-### 📋Propuesta del sistema📋
+## 📋Propuesta del sistema📋
 
  - [Carta de presentacion](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#carta-de-presentacion)
  - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
@@ -11,27 +11,27 @@
  - [Resumen de la propuesta](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#conclusion-de-la-propuesta)
 
 
-### 🧮Administracion del proyecto🧮
+## 🧮Administracion del proyecto🧮
 - [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
 - [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
 - [Planeacion y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
 - [Programacion de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
 
-### 👥Manual de usuario👥 
+## 👥Manual de usuario👥 
 
  - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introduccion)
  - [Instalacion](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalacion)
  - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
  - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Extras)
 
-### 🛠Manual Tecnico🛠 
+## 🛠Manual Tecnico🛠 
 
 - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introduccion)
 - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
     - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
     - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
     - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
-    
+
 - [Admnistracion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administracion)
 - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#extras)
