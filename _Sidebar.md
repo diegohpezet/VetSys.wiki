@@ -1,33 +1,37 @@
 # 📚Documentacion📚
 
-## [🏠Inicio🏠](https://github.com/lincNx/VetSysWiki/wiki)
+## [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
 
 ### 📋Propuesta del sistema📋
 
- - [Carta de presentacion](https://github.com/lincNx/VetSysWiki/wiki/Propuesta-de-Sistema#carta-de-presentacion)
- - [Resumen Ejecutivo](https://github.com/lincNx/VetSysWiki/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
- - [Recomendaciones de los analistas](https://github.com/lincNx/VetSysWiki/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
- - [Alternativas](https://github.com/lincNx/VetSysWiki/wiki/Propuesta-de-Sistema#alternativas)
- - [Resumen de la propuesta]()
+ - [Carta de presentacion](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#carta-de-presentacion)
+ - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
+ - [Recomendaciones de los analistas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
+ - [Alternativas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#alternativas)
+ - [Resumen de la propuesta](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#conclusion-de-la-propuesta)
 
 
 ### 🧮Administracion del proyecto🧮
-- [Oportunidad Inicial]()
-- [Viabilidad]()
-- [Necesidades del hardware y software]()
-- [Planeacion y control de actividades]()
-- [Programacion de fechas y tiempos]()
+- [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
+- [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
+- [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
+- [Planeacion y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
+- [Programacion de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
 
 ### 👥Manual de usuario👥 
 
- - [Introduccion](https://github.com/lincNx/VetSysWiki/wiki/Manual-De-Usuario#introduccion)
- - [Instalacion](https://github.com/lincNx/VetSysWiki/wiki/Manual-De-Usuario#instalacion)
- - [Uso](https://github.com/lincNx/VetSysWiki/wiki/Manual-De-Usuario#Uso)
- - [Extras](https://github.com/lincNx/VetSysWiki/wiki/Manual-De-Usuario#Extras)
+ - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introduccion)
+ - [Instalacion](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalacion)
+ - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
+ - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Extras)
 
 ### 🛠Manual Tecnico🛠 
 
-- [Introduccion]()
-- [Funciones]()
-- [Admnistracion]()
-- [Extras]()
+- [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introduccion)
+- [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
+    - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
+    - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
+    - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
+    
+- [Admnistracion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administracion)
+- [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#extras)
