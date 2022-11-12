@@ -1,0 +1,240 @@
+# Introduccion
+El actual documento tiene como objetivo proporcionarle al (Programador/Desarrollador/Analista/Tecnico) un vistazo sobre como funciona el sistema y de que manera esta conformado en caso de que el mismo necesite cualquier tipo de mantenimiento o actualizacion. 
+
+Los flujos determinan el sentido de la comunicación (lectura, escritura, o lectura/escritura), la posibilidad de posicionamiento directo o no en un determinado registro y la forma de operar el archivo. Cerrar el archivo implica cerrar el flujo, por ejemplo.
+
+Los archivos se clasifican en función del flujo de los datos o por el modo de acceso a los datos del archivo. En función de la dirección del flujo de los datos son de:
+
+
+# Funciones 
+
+- Las variables de las funciones son extraidas de la base de datos `MedSys.sql` y de los POST dentro del codigo
+- A continuacion se repasaran las principales dentro del programa 
+
+## Turnos 
+
+<h4>Cancelar y aceptar turnos</h4>
+
+Toma el numero de turno y modifica el status de este en la base de datos 
+
+```php 
+//Cancelar y aceptar turnos//
+if (isset($_REQUEST['cancelar'])) {
+    $sql = "UPDATE turnos SET status='Cancelado' WHERE id = :id";
+    $stmt = $conn->prepare($sql);
+    $stmt->bindParam(':id', $id, PDO::PARAM_INT);
+    $id = $_REQUEST['id'];
+    $stmt->execute();
+    echo "<meta http-equiv='refresh' content='0'>";
+}
+if (isset($_REQUEST['aceptar'])) {
+    $sql = "UPDATE turnos SET status='Confirmado' WHERE id = :id";
+    $stmt = $conn->prepare($sql);
+    $stmt->bindParam(':id', $id, PDO::PARAM_INT);
+    $id = $_REQUEST['id'];
+    $stmt->execute();
+    echo "<meta http-equiv='refresh' content='0'>";
+}
+
+```
+
+- Display Turnos
+Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
+
+```php
+/* Display de turnos/
+if ($user['status'] == 0) {
+    $stmt = $conn->prepare("SELECT FROM turnos WHERE dni_cliente = :dni ORDER BY start");
+    $stmt->bindParam(':dni', $user['dni']);
+    $stmt->execute();
+    $results_turnos = $stmt->fetch(PDO::FETCH_ASSOC);
+
+    $turnos = null;
+
+    if (is_countable($results_turnos)) {
+        if (count($results_turnos) != 0) {
+            $turnos = $results_turnos;
+        }
+    }
+} else {
+    $stmt = $conn->prepare("SELECT * FROM turnos WHERE DATE(start) = CURDATE() AND status = 'Confirmado'");
+    $stmt->execute();
+    $result_turnos = $stmt->fetchAll();
+
+    $turnos_hoy = null;
+
+    if (is_countable($result_turnos)) {
+        if (count($result_turnos) != 0) {
+            $turnos_hoy = $result_turnos;
+        }
+    }
+
+    $stmt = $conn->prepare("SELECT * FROM turnos WHERE DATE(start) >= CURDATE() AND status = 'Pendiente' ORDER BY start");
+    $stmt->execute();
+    $result_turnos = $stmt->fetchAll();
+
+    $turnos_pendientes = null;
+
+    if (is_countable($result_turnos)) {
+        if (count($result_turnos) != 0) {
+            $turnos_pendientes = $result_turnos;
+        }
+    }
+
+    $stmt = $conn->prepare("SELECT * FROM turnos WHERE DATE(start) > CURDATE() AND status = 'Confirmado' ORDER BY start");
+    $stmt->execute();
+    $result_turnos = $stmt->fetchAll();
+
+    $turnos_confirmados = null;
+
+    if (is_countable($result_turnos)) {
+        if (count($result_turnos) != 0) {
+            $turnos_confirmados = $result_turnos;
+        }
+    }
+}
+```
+
+- Crear Turnos
+Inserta en la tabla Turnos los datos designados.
+
+```php
+if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['fecha'])) {
+    $row = $conn->prepare("SELECT nombre FROM mascotas WHERE id_mascota = " . $_POST['id_mascota'] . "");
+    $row->execute();
+    $nombre = $row->fetchColumn();
+
+    $sql = "INSERT INTO turnos (title,dni_cliente,cliente,asunto,id_mascota,mascota,status,start,domicilio) values 
+        (:title,:dni,'" . $user['nombre'] . " " . $user['apellido'] . "',:asunto,:id_mascota,:mascota,'Pendiente',:fecha,:domicilio)";
+
+    $stmt = $conn->prepare($sql);
+    $stmt->bindValue(':title', $nombre ." | ". $_POST['asunto']);
+    $stmt->bindParam(':dni', $user['dni']);
+    $stmt->bindParam(':asunto', $_POST['asunto']);
+    $stmt->bindParam(':id_mascota', $_POST['id_mascota']);
+    $stmt->bindParam(':mascota', $nombre);
+    $stmt->bindParam(':fecha', $_POST['fecha']);
+    $stmt->bindParam(':domicilio', $_user['domicilio']);
+    if ($stmt->execute()) {
+        $message = 'Turno solicitado';
+        echo "<meta http-equiv='refresh' content='0'>";
+    } else {
+        $message = 'Error. Revise los datos';
+    }
+}
+```
+## Mascotas 
+
+- Insertar Mascotas
+Crea un entry de mascota en la tabla `Mascotas`
+
+```php
+//Insertar mascotas
+if (!empty($_POST['nombre']) && !empty($_POST['especie']) && !empty($_POST['sexo'])) {
+
+    $sql = "INSERT INTO mascotas (nombre,especie,sexo,dueño,id_dueño) values 
+        (:nombre,:especie,:sexo,'" . $user['nombre'] . " " . $user['apellido'] . "'," . $user['dni'] . ")";
+
+    $stmt = $conn->prepare($sql);
+
+    $stmt->bindParam(':nombre', $_POST['nombre']);
+    $stmt->bindParam(':especie', $_POST['especie']);
+    $stmt->bindParam(':sexo', $_POST['sexo']);
+
+    if ($stmt->execute()) {
+        $message = 'Mascota agregada';
+    } else {
+        $message = 'Error. Revise los datos';
+    }
+}
+```
+
+
+- Obtener Datos de Mascotas 
+Obtiene los datos de la tabla mascotas.
+```php
+//Obtener datos de mascotas
+$stmt = $conn->prepare("SELECT * FROM mascotas WHERE id_dueño = " . $user['dni'] . "");         /*Estas 3 lineas son la query de la clase*/
+$stmt->bindParam(':dni', $user['dni']);
+$stmt->execute();
+$results_mascotas = $stmt->fetch(PDO::FETCH_ASSOC);
+
+$mascotas = null;
+
+if (is_countable($results_mascotas)) {
+    if (count($results_mascotas) != 0) {
+        $mascotas = $results_mascotas;
+    }
+} 
+```
+
+- Mostrar Informacion de mascotas 
+Muestra la informacion de la mascota seleccionada mediante ID
+```php
+//Mostrar información de mascota
+if (isset($_GET['datos_mascota'])) {
+    $stmt = $conn->prepare("SELECT * FROM mascotas WHERE id_mascota = :id");
+    $stmt->bindParam(':id', $_GET['datos_mascota']);
+    $stmt->execute();
+    $results = $stmt->fetch(PDO::FETCH_ASSOC);
+
+    $mascota = null;
+
+    if (count($results) > 0) {
+        $mascota = $results;
+    }
+```
+
+## Fichas 
+
+- Crear Fichas
+Inserta en la tabla fichas un nuevo registro
+
+```php
+if ($_POST) {php
+    $sql = "INSERT INTO fichas VALUES (NULL, $id, :mascota, :fecha, :maniobra, :descripcion, :estudios_complementarios, :diagnostico, :tratamiento, :indicaciones)";
+    $stmt = $conn->prepare($sql);
+    $stmt->bindParam(':mascota',$title);
+    $stmt->bindParam(':fecha',$_POST['fecha']);
+    $stmt->bindParam(':maniobra',$_POST['maniobra']);
+    $stmt->bindParam(':descripcion',$_POST['descripcion']);
+    $stmt->bindParam(':estudios_complementarios',$_POST['estudios_complementarios']);
+    $stmt->bindParam(':diagnostico',$_POST['diagnostico']);
+    $stmt->bindParam(':tratamiento',$_POST['tratamiento']);
+    $stmt->bindParam(':indicaciones',$_POST['indicaciones']);
+
+    if ($stmt->execute()) {
+        header('Location: fichas_Display.php?datos_mascota=' . $id . '');
+    } else {
+        echo $sql;
+    }
+}
+```
+
+- Display Fichas
+Muestra las fichas de las visitas en pantalla
+```php 
+//Display de Fichas
+$data = $_GET['datos_mascota'];
+
+$stmt = $conn->prepare("SELECT nombre FROM mascotas WHERE id_mascota = $data");
+$stmt->execute();
+$results = $stmt->fetch(PDO::FETCH_ASSOC);
+
+$title = $results["nombre"];
+
+$stmt = $conn->prepare("SELECT * FROM fichas WHERE id_mascota = $data");
+$stmt->execute();
+$results = $stmt->fetchAll();
+
+$ficha = null;
+
+if (count($results) > 0) {
+    $ficha = $results;
+}
+```
+
+# Administracion
+
+
+# Extras
