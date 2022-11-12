@@ -29,8 +29,8 @@
 
 - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introduccion)
 - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
-    - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
-    - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
-    - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
+    - [Turnos](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
+    - [Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
+    - [Fichas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
 - [Admnistracion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administracion)
 - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#extras)
