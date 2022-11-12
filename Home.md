@@ -7,25 +7,34 @@
 <div align="center">
 
  ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) 
+
  ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) 
+
  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
+
  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
  ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+
  <a href='https://github.com/shivamkapasia0' target="_blank"><img alt='FontAwesome' src='https://img.shields.io/badge/FontAwesome-100000?style=for-the-badge&logo=FontAwesome&logoColor=white&labelColor=09003F&color=09003F'/></a>
+
 <a href='https://github.com/shivamkapasia0' target="_blank"><img alt='PHP' src='https://img.shields.io/badge/MyADMIN-100000?style=for-the-badge&logo=PHP&logoColor=83597B&labelColor=000000&color=83597B'/></a>
+
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-  ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
 
 <div align="center">
 
 ## 📝 Tabla de contenidos
-- [Introduccion](https://github.com/lincNx/VetSysWiki/wiki/Home)
+- [Introduccion](https://github.com/diegohpezet/VetSys/wiki)
 - [Propuesta Del Sistema](https://github.com/lincNx/VetSysWiki/wiki/Propuesta-de-Sistema)
-- [Administracion del proyecto](https://github.com/lincNx/VetSysWiki/wiki/Propuesta-de-Sistema)
-- [Manual de usuario](https://github.com/lincNx/VetSysWiki/wiki/Manual-De-Usuario)
-- [Manual Tecnico](https://github.com/lincNx/VetSysWiki/wiki/Manual-Tecnico)
+- [Administracion del proyecto](https://github.com//diegohpezet/VetSys/wiki/Propuesta-de-Sistema)
+- [Manual de usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario)
+- [Manual Tecnico](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico)
 
 </div>
