@@ -10,9 +10,6 @@ A lo largo del desarrollo del proyecto nos encontramos en necesidad de esquemati
 
 ![modelo](https://user-images.githubusercontent.com/56304084/201429544-2a64554e-886d-4fcd-856f-7f8bab7b0880.jpg)
 
-
-
-
 - `Diagrama de casos de uso `
 
 ![DiagCasosdesuso](https://user-images.githubusercontent.com/56304084/201427800-6015122d-388f-44aa-8b57-89b0293409d1.png)

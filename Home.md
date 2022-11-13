@@ -22,6 +22,13 @@
 
 <div align="center">
 
+Toda la documentacion correspondiente al sistema se encuentra archivada en esta wikipedia. 
+
+
+</div>
+
+<div align="center">
+
 ## 📝 Tabla de contenidos
 - [Introduccion](https://github.com/diegohpezet/VetSys/wiki)
 - [Propuesta Del Sistema](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema)
