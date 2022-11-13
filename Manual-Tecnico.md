@@ -38,11 +38,11 @@ if (isset($_REQUEST['aceptar'])) {
 
 ```
 
-- Display Turnos
+<h4> Display Turnos </h4>
 Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
 
 ```php
-/* Display de turnos/
+// Display de turnos//
 if ($user['status'] == 0) {
     $stmt = $conn->prepare("SELECT FROM turnos WHERE dni_cliente = :dni ORDER BY start");
     $stmt->bindParam(':dni', $user['dni']);
@@ -95,7 +95,7 @@ if ($user['status'] == 0) {
 }
 ```
 
-- Crear Turnos
+<h4> Crear Turnos</h4>
 Inserta en la tabla Turnos los datos designados.
 
 ```php
@@ -125,7 +125,7 @@ if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['f
 ```
 ## Mascotas 
 
-- Insertar Mascotas
+<h4> Insertar Mascotas </h4>
 Crea un entry de mascota en la tabla `Mascotas`
 
 ```php
@@ -150,8 +150,9 @@ if (!empty($_POST['nombre']) && !empty($_POST['especie']) && !empty($_POST['sexo
 ```
 
 
-- Obtener Datos de Mascotas 
+<h4> Obtener Datos de Mascotas </h4> 
 Obtiene los datos de la tabla mascotas.
+
 ```php
 //Obtener datos de mascotas
 $stmt = $conn->prepare("SELECT * FROM mascotas WHERE id_dueño = " . $user['dni'] . "");         /*Estas 3 lineas son la query de la clase*/
@@ -168,7 +169,8 @@ if (is_countable($results_mascotas)) {
 } 
 ```
 
-- Mostrar Informacion de mascotas 
+<h4> Mostrar Informacion de mascotas </h4>
+
 Muestra la informacion de la mascota seleccionada mediante ID
 ```php
 //Mostrar información de mascota
@@ -187,7 +189,8 @@ if (isset($_GET['datos_mascota'])) {
 
 ## Fichas 
 
-- Crear Fichas
+<h4>Crear Fichas</h4>
+
 Inserta en la tabla fichas un nuevo registro
 
 ```php
@@ -211,7 +214,8 @@ if ($_POST) {php
 }
 ```
 
-- Display Fichas
+<h4> Display Fichas </h4>
+
 Muestra las fichas de las visitas en pantalla
 ```php 
 //Display de Fichas
