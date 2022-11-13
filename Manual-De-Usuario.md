@@ -1,5 +1,5 @@
 # Introduccion
-El actual documento tiene como objetivo proporcionarle al usuario comun del sistema una guia sobre como desplegar y instalar el sistema en su totalidad asi como tambien proporcionarle una guida sobre como usarlo.
+El actual documento tiene como objetivo proporcionarle al usuario comun del sistema una guia sobre como desplegar y instalar el sistema en su totalidad asi como tambien proporcionarle una guia sobre como usarlo.
 # Instalacion
 
 Como desplegar la pagina paso por paso.
