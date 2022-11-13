@@ -4,7 +4,6 @@
 
 ## 📋Propuesta del sistema📋
 
- - [Carta de presentacion](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#carta-de-presentacion)
  - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
  - [Recomendaciones de los analistas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
  - [Alternativas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#alternativas)
