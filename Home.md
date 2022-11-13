@@ -21,8 +21,11 @@
 </div>
 
 <div align="center">
+
 ***
+
 **Toda la documentacion correspondiente al sistema se encuentra archivada en esta wikipedia.**
+
 ***
 
 </div>
