@@ -96,7 +96,7 @@ if ($user['status'] == 0) {
 ```
 
 <h4> Crear Turnos</h4>
-Inserta en la tabla Turnos los datos designados.
+Inserta en la tabla `Turnos` los datos designados.
 
 ```php
 if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['fecha'])) {
@@ -151,7 +151,7 @@ if (!empty($_POST['nombre']) && !empty($_POST['especie']) && !empty($_POST['sexo
 
 
 <h4> Obtener Datos de Mascotas </h4> 
-Obtiene los datos de la tabla mascotas.
+Obtiene los datos de la tabla `mascotas`.
 
 ```php
 //Obtener datos de mascotas
@@ -191,7 +191,7 @@ if (isset($_GET['datos_mascota'])) {
 
 <h4>Crear Fichas</h4>
 
-Inserta en la tabla fichas un nuevo registro
+Inserta en la tabla `fichas` un nuevo registro
 
 ```php
 if ($_POST) {php
