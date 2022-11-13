@@ -13,7 +13,7 @@ Los archivos se clasifican en función del flujo de los datos o por el modo de a
 
 ## Turnos 
 
-<h4>Cancelar y aceptar turnos</h4>
+<h3>Cancelar y aceptar turnos</h3>
 
 Toma el numero de turno y modifica el status de este en la base de datos 
 
@@ -38,7 +38,7 @@ if (isset($_REQUEST['aceptar'])) {
 
 ```
 
-<h4> Display Turnos </h4>
+<h3> Display Turnos </h3>
 Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
 
 ```php
@@ -95,7 +95,7 @@ if ($user['status'] == 0) {
 }
 ```
 
-<h4> Crear Turnos</h4>
+<h3> Crear Turnos</h3>
 Inserta en la tabla `Turnos` los datos designados.
 
 ```php
@@ -125,7 +125,7 @@ if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['f
 ```
 ## Mascotas 
 
-<h4> Insertar Mascotas </h4>
+<h3> Insertar Mascotas </h3>
 Crea un entry de mascota en la tabla `Mascotas`
 
 ```php
@@ -150,7 +150,7 @@ if (!empty($_POST['nombre']) && !empty($_POST['especie']) && !empty($_POST['sexo
 ```
 
 
-<h4> Obtener Datos de Mascotas </h4> 
+<h3> Obtener Datos de Mascotas </h3> 
 Obtiene los datos de la tabla `mascotas`.
 
 ```php
@@ -169,7 +169,7 @@ if (is_countable($results_mascotas)) {
 } 
 ```
 
-<h4> Mostrar Informacion de mascotas </h4>
+<h3> Mostrar Informacion de mascotas </h3>
 
 Muestra la informacion de la mascota seleccionada mediante ID
 ```php
@@ -189,7 +189,7 @@ if (isset($_GET['datos_mascota'])) {
 
 ## Fichas 
 
-<h4>Crear Fichas</h4>
+<h3>Crear Fichas</h3>
 
 Inserta en la tabla `fichas` un nuevo registro
 
@@ -214,7 +214,7 @@ if ($_POST) {php
 }
 ```
 
-<h4> Display Fichas </h4>
+<h3> Display Fichas </h3>
 
 Muestra las fichas de las visitas en pantalla
 ```php 
