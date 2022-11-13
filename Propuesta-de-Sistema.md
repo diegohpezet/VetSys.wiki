@@ -44,4 +44,28 @@ Hemos implementado el uso de muchas herramientas para completar el sistema de in
 
 # Alternativas
 
+Debido a que el sistema  esta enfocado en un funcionamiento de Crear/Leer/Editar/Borrar Registros el mismo puede ser adaptado en multiples contextos dependiendo de las necesidades del usuario. La persistencia CRUD en cuanto concierne en la administracion de bases de datos es el cimiento basico para estos tipos de sistemas.
+
+Por lo tanto, se proponen 3 posibles alternativas:
+
+- La Veterinaria: Sistema Actualmente propuesto, Se crean, leen, editan y borran registros tanto de pacientes como de clientes asi como tambien se administran los turnos de los mismos.
+
+- El Banco: Debido a la naturaleza del CRUD, en un banco donde constantemente se manejan y alteran los datos de clientes inversiones y capital entre muchas cosas mas, seria de mucha utilidad la implementacion del sistema.
+
+- La Escuela: El ejemplo mas primitivo de aplicacion del CRUD es la escuela. Constantemente se administran los datos de alumnos, docentes y empleados, el sistema encajaria como anillo al dedo.
+
+
+En los 3 casos costos y beneficios no cambiarian en nada con los ya propuestos, la naturaleza versatil del sistema y su adaptibilidad es una de sus principales virtudes, por lo que las desventajas verdaderamente no existen en este caso.
+
+
+
+
+
+
+
+
+
+
+
+
 # Conclusion de la propuesta
