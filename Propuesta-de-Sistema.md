@@ -58,14 +58,4 @@ Por lo tanto, se proponen 3 posibles alternativas:
 En los 3 casos costos y beneficios no cambiarian en nada con los ya propuestos, la naturaleza versatil del sistema y su adaptibilidad es una de sus principales virtudes, por lo que las desventajas verdaderamente no existen en este caso.
 
 
-
-
-
-
-
-
-
-
-
-
 # Conclusion de la propuesta

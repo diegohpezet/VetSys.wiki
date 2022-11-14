@@ -6,6 +6,7 @@
 
  - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
  - [Recomendaciones de los analistas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
+ - [Esquemas de estudio](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#diagramacion-y-esquemas-de-estudio)
  - [Alternativas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#alternativas)
  - [Resumen de la propuesta](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#conclusion-de-la-propuesta)
 
