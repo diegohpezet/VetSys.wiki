@@ -8,6 +8,7 @@ En la naturaleza de su problema vimos una clara solucion, digitalizar el proceso
 De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad Inicial**.
 
 # Viabilidad
+Al tratarse del desarrollo de un sistema de administracion de datos y debido a la experiencia previa del equipo en el desarrollo de software, el proyecto es completamente viable de realizar pudiendo proyectarse por parte del equipo hasta su completa terminacion.
  
  ## Tecnica 
  - Debido a que previo al inicio del proyecto el equipo ya contaba con las herramientas e infraestructura para trabajar en el mismo (Computadoras, Internet, Conocimientos Tecnicos en programacion y manejo de datos) nos fue viable desarrollar el sistema en su totalidad y sin poseer mayor complicacion a la hora de deployearlo en cualquier entorno.
