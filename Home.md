@@ -35,7 +35,7 @@
 
 |  📝 Tabla de contenidos         |
 | --------- |
-| s- [Introduccion](https://github.com/diegohpezet/VetSys/wiki)| 
+| - [Introduccion](https://github.com/diegohpezet/VetSys/wiki)| 
 | - [Propuesta Del Sistema](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema) |
 | - [Administracion del proyecto](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto) |
 | - [Manual de usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario) |
