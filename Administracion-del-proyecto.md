@@ -1,4 +1,4 @@
-# Oportunidad Inicial
+# Oportunidad Inicial y inicio del proyecto
 
 Desde el momento en el que se nos planteo desarrollar un sistema el equipo comenzo a la correspondiente investigacion. La principal oportunidad que se nos presento
 fue la traida por un familiar de unos los integrantes del equipo la cual posee una veterinaria, la misma poseia un problema de organizacion respecto al registro de turnos 
@@ -6,6 +6,18 @@ y datos de clientes ya que de manera rudimentaria el metodo que utilizaba anteri
 
 En la naturaleza de su problema vimos una clara solucion, digitalizar el proceso proporcionandole a los usuarios una interaccion directa con la veterinaria.
 De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad Inicial**.
+
+# Objetivos del sistema
+ 
+ - Permitir Leer Borrar Editar y Crear registros.
+ - Brindarle al usuario una interaccion mas directa con la veterinaria.
+ - Permitirle a la administradora organizar de manera mas eficiente tanto turnos como pacientes.
+ - Briindar la posibilidad de crear fichas para hacer un seguimiento de los pacientes.
+ - Ofrecerle al usuario un calendario para estar pendiente de los tiempos de la veterinaria.
+
+
+
+
 
 # Viabilidad
 Al tratarse del desarrollo de un sistema de administracion de datos y debido a la experiencia previa del equipo en el desarrollo de software, el proyecto es completamente viable de realizar pudiendo proyectarse por parte del equipo hasta su completa terminacion.
