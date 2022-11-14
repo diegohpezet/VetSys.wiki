@@ -11,7 +11,7 @@ De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad I
  
 
  ## Tecnica 
- - 
+ - Debido a que previo al inicio del proyecto el equipo ya contaba con las herramientas e infraestructura para trabajar en el mismo (Computadoras, Internet, Conocimientos Tecnicos en programacion y manejo de datos) nos fue viable desarrollar el sistema en su totalidad y sin poseer mayor complicacion a la hora de deployearlo en cualquier entorno.
 
  ## Operacional
  - 
