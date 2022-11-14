@@ -33,10 +33,10 @@
 <div align="center">
 
 ## 📝 Tabla de contenidos
-- [Introduccion](https://github.com/diegohpezet/VetSys/wiki)
-- [Propuesta Del Sistema](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema)
-- [Administracion del proyecto](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto)
-- [Manual de usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario)
-- [Manual Tecnico](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico)
+| [Introduccion](https://github.com/diegohpezet/VetSys/wiki)| 
+| [Propuesta Del Sistema](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema) |
+| [Administracion del proyecto](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto) |
+| [Manual de usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario) |
+| [Manual Tecnico](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico) |
 
 </div>
