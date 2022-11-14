@@ -9,7 +9,6 @@ De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad I
 
 # Viabilidad
  
-
  ## Tecnica 
  - Debido a que previo al inicio del proyecto el equipo ya contaba con las herramientas e infraestructura para trabajar en el mismo (Computadoras, Internet, Conocimientos Tecnicos en programacion y manejo de datos) nos fue viable desarrollar el sistema en su totalidad y sin poseer mayor complicacion a la hora de deployearlo en cualquier entorno.
 
@@ -17,11 +16,7 @@ De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad I
  - Operacionalmente el sistema es completamente funcional y viable, las multiples versiones realizadas fueron testeadas y seguidas por el cliente, gracias al feedback se añadieron mas funciones de las planeadas en un inicio y se comprobo que el sistema es completamenta utilizable y adaptable a varios tipos de entorno.
 
  ## Economica
- -
-
-
-
-
+ - A nivel economico el proyecto es completamente viable, no se presentaron mayores complicaciones o trabas respecto al capital o alguna necesidad de inversion, En terminos economicos el costo de produccion y desarrollo del sistema no es para nada elevado, las necesidades no van mas alla de una computadora y internet. 
 
 
 # Necesidades del hardware y software
