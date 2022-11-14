@@ -14,7 +14,7 @@ De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad I
  - Debido a que previo al inicio del proyecto el equipo ya contaba con las herramientas e infraestructura para trabajar en el mismo (Computadoras, Internet, Conocimientos Tecnicos en programacion y manejo de datos) nos fue viable desarrollar el sistema en su totalidad y sin poseer mayor complicacion a la hora de deployearlo en cualquier entorno.
 
  ## Operacional
- - 
+ - Operacionalmente el sistema es completamente funcional y viable, las multiples versiones realizadas fueron testeadas y seguidas por el cliente, gracias al feedback se añadieron mas funciones de las planeadas en un inicio y se comprobo que el sistema es completamenta utilizable y adaptable a varios tipos de entorno.
 
  ## Economica
  -
