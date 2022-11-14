@@ -13,6 +13,7 @@
 
 ## 🧮Administracion del proyecto🧮
 - [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
+- [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#objetivos-del-sistema)
 - [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
   - [Tecnica]()
   - [Operacional]()
