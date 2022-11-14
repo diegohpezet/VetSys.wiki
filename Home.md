@@ -32,9 +32,9 @@
 
 <div align="center">
 
-## 📝 Tabla de contenidos
+## 
 
-|           |
+|  📝 Tabla de contenidos         |
 | --------- |
 | [Introduccion](https://github.com/diegohpezet/VetSys/wiki)| 
 | [Propuesta Del Sistema](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema) |
