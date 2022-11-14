@@ -14,6 +14,9 @@
 ## 🧮Administracion del proyecto🧮
 - [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
 - [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
+ - [Tecnica]()
+ - [Operacional]()
+ - [Economica]()
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
 - [Planeacion y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
 - [Programacion de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
