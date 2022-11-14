@@ -21,7 +21,8 @@ Al tratarse del desarrollo de un sistema de administracion de datos y debido a l
 
 
 # Necesidades del hardware y software
-
+Las necesidades de hardware y software como se comento anteriormente no escapan mas alla de las computadoras convencionales y una conexion a internet normal. Debido a la naturaleza retrocompatible de los lenguajes utilizados para desarrollar el sistema, el mismo es capaz de ser instalado y utilizado en multiples sistemas operativos (Windows, MacOS, Linux, Etc).
+ 
 # Planeacion y control de actividades
 
 # Programacion de fechas y tiempos
