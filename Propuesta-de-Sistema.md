@@ -6,7 +6,11 @@
 El equipo de analistas de sistemas recomienda para el correcto funcionamiento y utilizacion del sistema poseer almenos una computadora o laptop estandar y contar con una 
 conexion a internet estable.
 
+Entre otros requisitos respecto al software es necesario poseer los siguientes programas y herramientas instaladas en la computadora.
 
+ - En caso de desear hostear el sistema de manera local [XAMPP] () 
+ - Instalar un Navegador, de preferencia Google Chrome/ Mozilla Firefox.
+ - Visual Studio Code o cualquier IDE de preferencia en caso de querer manipular las funcionalidades del sistema. 
 
 
 # Diagramacion y Esquemas de estudio
