@@ -2,7 +2,12 @@
 
 # Resumen Ejecutivo
 
-# Recomendaciones
+# Recomendaciones de los analistas
+El equipo de analistas de sistemas recomienda para el correcto funcionamiento y utilizacion del sistema poseer almenos una computadora o laptop estandar y contar con una 
+conexion a internet estable.
+
+
+
 
 # Diagramacion y Esquemas de estudio
 
