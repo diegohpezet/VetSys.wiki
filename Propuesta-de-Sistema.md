@@ -17,7 +17,8 @@ Entre otros requisitos respecto al software es necesario poseer los siguientes p
 
 A lo largo del desarrollo del proyecto nos encontramos en necesidad de esquematizar el sistema para un mayor entendimiento y mejor planificacion del mismo. La metodologia usada durante el desarrollo fue la Agil.
 
-![modelo](https://user-images.githubusercontent.com/56304084/201429544-2a64554e-886d-4fcd-856f-7f8bab7b0880.jpg)
+![modelo](https://user-images.githubusercontent.com/56304084/201986261-9ad39b2c-74ef-4219-a122-23fe9f0815cb.png)
+
 
 - `Diagrama de casos de uso `
 
