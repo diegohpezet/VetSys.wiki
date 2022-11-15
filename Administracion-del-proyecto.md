@@ -141,7 +141,7 @@ Se utilizaron estos 2 metodos para organizar todas las actividades por realizar,
 
 <div align="center">
 
-<h2> Desarrollado por:<a name = "authors"></a> </h2>
+
 
 <table>
   <tbody>
