@@ -44,7 +44,7 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
 
 Analisis
  - Revisamos las bases de la informacion recopilada para proceder con el proyecto. 
- - Inicio 2/5/22 - 19/5/22
+ - Inicio y Fin: 2/5/22 - 19/5/22
  
 
 
