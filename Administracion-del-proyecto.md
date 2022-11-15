@@ -125,11 +125,33 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
 ## `Fin De Las Actividades.`
 
 
-
 # Programacion de fechas y tiempos
+
+Se utilizaron estos 2 metodos para organizar todas las actividades por realizar,  
+
 
 ## Diagrama de Gantt
 ![Diagrama de Gantt](https://user-images.githubusercontent.com/56304084/201937002-eaac3380-414c-4ad4-8298-cfb3eff15ef6.png)
 
 ## Diagrama de Pert
 ![DiagramaPert](https://user-images.githubusercontent.com/56304084/201922741-72795ed1-87cb-4407-9b52-8480bd284df5.png)
+
+
+# Administracion de los miembros del equipo de analis de sistema
+
+<div align="center">
+
+<h2> Desarrollado por:<a name = "authors"></a> </h2>
+
+<table>
+  <tbody>
+    <tr>
+      <td align="center"><a href="https://github.com/diegohpezet"><img src="https://avatars.githubusercontent.com/u/74683374?v=4?s=100" width="150px;" alt="Diego Pezet"/><br /><sub><b>Pezet Diego</b></sub></a><br/><a href=asd title="Diseño">🎨</a>  <a href=asd title="Programacion">💻</a> <a href=asd title="Idea Inicial">💡</a></td>
+      <td align="center"><a href="https://github.com/lincNx"><img src="https://avatars.githubusercontent.com/u/56304084?v=4?s=100" width="150px;" alt="Lucas Santacruz"/><br /><sub><b>Santacruz Lucas</b></sub></a><br /><a href="#infra-lukepistrol" title="Infraestructura (Hosting, Herramientas, etc)">🚇</a> <a href="https://github.com/CodeEditApp/CodeEdit/commits?author=lukepistrol" title="Tests">⚠️</a> <a href="https://github.com/CodeEditApp/CodeEdit/commits?author=lukepistrol" title="Documentacion">📚</a></td>  
+      <td align="center"><a href="https://github.com/Brisa-dlC"><img src="https://avatars.githubusercontent.com/u/101837577?v=4?s=200" width="150px;" alt="Pavel Kasila"/><br /><sub><b>de la Cerda Brisa</b></sub></a><br /><a href="#infra-pkasila" title="Infraestructura (Hosting, Herramientas, etc)">🚇</a> <a href="https://github.com/CodeEditApp/CodeEdit/commits?author=pkasila" title="Tests">⚠️</a> <a href="https://github.com/CodeEditApp/CodeEdit/commits?author=pkasila" title="Diseño">🎨</a></td> 
+      <td align="center"><a href="https://github.com/Elmuri"><img src="https://avatars.githubusercontent.com/u/101751763?v=4?s=100" width="150px;" alt="Marco Carnevali"/><br /><sub><b>Correia Marcos</b></sub></a><br /><a href="#infra-MarcoCarnevali" title="Infraestructura (Hosting, Herramientas, etc)">🚇</a> <a href="https://github.com/CodeEditApp/CodeEdit/commits?author=MarcoCarnevali" title="Tests">⚠️</a> <a href="https://github.com/CodeEditApp/CodeEdit/commits?author=MarcoCarnevali" title="Programacion">💻</a></td>     
+    </tr>
+  </tbody>
+</table>
+
+</div>
