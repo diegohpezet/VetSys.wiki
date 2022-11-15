@@ -11,6 +11,18 @@ Los archivos se clasifican en función del flujo de los datos o por el modo de a
 - Las variables de las funciones son extraidas de la base de datos `MedSys.sql` y de los POST dentro del codigo
 - A continuacion se repasaran las principales dentro del programa 
 
+
+<h3>Borrar turnos anteriores</h3>
+Al cargar la página se borran todos los turnos antiguos, para ahorrar espacio
+
+```php 
+$sql = "DELETE FROM turnos WHERE DATE(start) < CURDATE()";
+$stmt = $conn->prepare($sql);
+$stmt->execute();
+```
+
+
+
 ## Turnos 
 
 <h3>Cancelar y aceptar turnos</h3>
@@ -186,6 +198,34 @@ if (isset($_GET['datos_mascota'])) {
         $mascota = $results;
     }
 ```
+
+<h3>Borrar Mascota</h3>
+En base a una ID obtenida por URL borra los datos de la mascota correspondiente.
+
+```php 
+if(array_key_exists('deleteBtn', $_POST)) {
+    borrarMascota();
+}
+
+function borrarMascota() {
+    include("database.php");
+    $sql = "DELETE FROM mascotas WHERE id_mascota = " . $_GET['datos_mascota'] ."";
+    $stmt = $conn->prepare($sql);
+    if ($stmt->execute()) {
+        header("location: pacientes.php");
+        echo "
+        <br>
+        <div class='container border h5'>
+          <p>
+            Mascota eliminada
+          </p>
+        </div>";
+    } else {
+        echo $sql;
+    }
+}
+```
+
 
 ## Fichas 
 
