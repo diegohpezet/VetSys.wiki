@@ -67,6 +67,26 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
 ### Trabajar en la base de datos  (Inicio y Fin: 6/6/22 - 16/6/22 )
  - `Aportar a la base de datos a la vez que se trabaja en el diseño.`
 
+### Presentación del primer prototipo (Inicio y Fin: 17/6/22 - 17/6/22 )
+ - `Presentamos ante el profesor el primer prototipo del proyecto. `
+
+### Correcciones  (Inicio y Fin: 20/6/22 - 23/6/22 )
+ - ` Se trabaja en las correcciones planteadas por el profesor.`
+ 
+### Presentación prototipo corregido (Inicio y Fin: 24/6/22 - 24/6/22)
+ - `Presentamos ante el profesor la revisiòn del primer prototipo con las correciones realizadas. `
+
+### Diseño de segundo prototipo (Inicio y Fin: 27/6/22 - 15/7/22 )
+ - `Trabajar en el diseño de la aplicación más a fondo, avanzando en el desarrollo.`
+
+### Avance en la base de datos (Inicio y Fin: 27/6/22 - 15/7/22 )
+ - `Trabajar más a fondo en la base de datos, avanzando en el desarrollo.`
+
+## `Receso Invernal 18/7/22 - 29/7/22`
+
+###  (Inicio y Fin: )
+ - ` `
+
 # Programacion de fechas y tiempos
 
 ## Diagrama de Gantt
