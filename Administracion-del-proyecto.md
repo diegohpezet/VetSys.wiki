@@ -44,28 +44,28 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
 
 
 ###  (Inicio y Fin: )
- -
+ - ` `
 
 ### Analisis (Inicio y Fin: 2/5/22 - 19/5/22)
  - `Revisamos las bases de la informacion recopilada para proceder con el proyecto. `
 
 ### Revision y creacion del Gantt (Inicio y Fin: 20/5/22 - 20/5/22)
-- Revisamos y creamos un diagrama de gantt para el seguimiento del proyecto
+- `Revisamos y creamos un diagrama de gantt para el seguimiento del proyecto.`
 
 ### Correccion (Inicio y Fin: 23/5/22 - 23/5/22)
-- Coregimos los errores encontrados en la revisión del Gantt con el profesor
+- `Coregimos los errores encontrados en la revisión del Gantt con el profesor.`
 
 ### Diseño de Gráficos (Inicio y Fin: 26/5/22 - 3/6/22)
-- Diseño y presentación de diagrama de clases y diagrama entidad relación.
+- `Diseño y presentación de diagrama de clases y diagrama entidad relación.`
 
 ### Presentación del Análisis (Inicio y Fin: 26/5/22 - 3/6/22 )
-- Presentamos el analisis realizado en el sistema.
+- `Presentamos el analisis realizado en el sistema.`
 
 ### Diseño de prototipo (Inicio y Fin: 6/6/22 - 16/6/22 )
- - Trabajamos en el aspecto del software y sus funcionalidades.
+ - `Trabajamos en el aspecto del software y sus funcionalidades.`
 
 ### Trabajar en la base de datos  (Inicio y Fin: 6/6/22 - 16/6/22 )
- - Aportar a la base de datos a la vez que se trabaja en el diseño.
+ - `Aportar a la base de datos a la vez que se trabaja en el diseño.`
 
 # Programacion de fechas y tiempos
 
