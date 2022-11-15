@@ -37,8 +37,15 @@ exceda el capital del usuario comun.
 
 
 # Planeacion y control de actividades
-Durante la
-Las tareas fueron distribuidas y divididas de la siguiente manera.
+Durante la planificacion del proyecto consideramos el mejor accionar posible para generar un 
+ambiente de desarrollo correcto para el sistema.
+
+Las tareas fueron distribuidas y divididas de la siguiente manera:
+
+Analisis
+ - Revisamos las bases de la informacion recopilada para proceder con el proyecto. 
+ - Inicio 2/5/22 - 19/5/22
+ 
 
 
 
