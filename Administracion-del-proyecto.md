@@ -38,8 +38,8 @@ exceda el capital del usuario comun.
 
 # Planeacion y control de actividades
 
-![Diagrama de pert](https://user-images.githubusercontent.com/56304084/201789668-8d99153e-c074-4baa-a213-4baaabe74fc5.png)
 
+![DiagramaPert](https://user-images.githubusercontent.com/56304084/201922741-72795ed1-87cb-4407-9b52-8480bd284df5.png)
 
 
 
