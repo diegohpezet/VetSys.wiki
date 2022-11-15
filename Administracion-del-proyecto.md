@@ -45,3 +45,5 @@ exceda el capital del usuario comun.
 
 
 # Programacion de fechas y tiempos
+![Diagrama de Gantt](https://user-images.githubusercontent.com/56304084/201937002-eaac3380-414c-4ad4-8298-cfb3eff15ef6.png)
+ 
