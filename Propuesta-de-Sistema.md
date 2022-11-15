@@ -8,7 +8,7 @@ conexion a internet estable.
 
 Entre otros requisitos respecto al software es necesario poseer los siguientes programas y herramientas instaladas en la computadora.
 
- - En caso de desear hostear el sistema de manera local [XAMPP] (https://www.apachefriends.org/es/index.html) 
+ - En caso de desear hostear el sistema de manera local [XAMPP](https://www.apachefriends.org/es/index.html) 
  - Instalar un Navegador, de preferencia `Google Chrome/ Mozilla Firefox.`
  - `Visual Studio Code` o cualquier IDE de preferencia en caso de querer manipular las funcionalidades del sistema. 
 
