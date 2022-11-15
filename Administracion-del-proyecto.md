@@ -137,7 +137,7 @@ Se utilizaron estos 2 metodos para organizar todas las actividades por realizar,
 ![DiagramaPert](https://user-images.githubusercontent.com/56304084/201922741-72795ed1-87cb-4407-9b52-8480bd284df5.png)
 
 
-# Administracion de los miembros del equipo de analis de sistema
+# Administracion de los miembros del equipo de analisis de sistema
 
 <div align="center">
 
