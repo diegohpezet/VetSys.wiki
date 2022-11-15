@@ -43,8 +43,7 @@ ambiente de desarrollo correcto para el sistema.
 Las tareas fueron distribuidas y divididas de la siguiente manera:
 
 
-###  (Inicio y Fin: )
- - ` `
+
 
 ### Analisis (Inicio y Fin: 2/5/22 - 19/5/22)
  - `Revisamos las bases de la informacion recopilada para proceder con el proyecto. `
@@ -84,8 +83,48 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
 
 ## `Receso Invernal 18/7/22 - 29/7/22`
 
-###  (Inicio y Fin: )
- - ` `
+### Presentación segundo prototipo (Inicio y Fin: 1/8/22 - 5/8/22 )
+ - `Presentamos ante el profesor el segundo prototipo del sistema. `
+
+### Correcciones segundo prototipo (Inicio y Fin: 8/8/22 - 18/8/22)
+ - `Trabajamos en las correcciones planteadas tras presentar el segundo prototipo. `
+ 
+### Presentacion segundo prototipo con correciones (Inicio y Fin:19/8/22 - 19/8/22 )
+ - `Presentamos ante el profesor el segundo prototipo con las correcciones realizadas. `
+
+## `Semana de descanso 22/8/22 - 26/8/22`
+
+### Diseño de versión final (Inicio y Fin: 29/8/22 - 29/9/22)
+ - `Trabajamos en el diseño del sistema final. `
+
+### Presentación versión final (Inicio y Fin: 30/9/22 - 30/9/22 )
+ - `Presentamos ante el profesor el diseño final del proyecto.`
+
+
+### Correcciones (Inicio y Fin: 3/10/22 - 7/10/22 )
+ - ` Aplicamos las correcciones planteadas al diseño final.`
+
+### Test 1 (Inicio y Fin: 10/10/22 - 14/10/22 )
+ - `Probamos la funcionalidad del sistema en un entorno real.`
+
+### Mantenimiento y correcciones (Inicio y Fin: 17/10/22 - 21/10/22 )
+ - `Realizamos una revisión y arreglos tras descubrir fallas en el primer test. `
+
+### Test 2 (Inicio y Fin:24/10/22 - 28/10/22 )
+ - `Realizamos una segunda prueba del funcionamiento del software.`
+
+### Ultimos retoques (Inicio y Fin: 31/10/22 - 4/11/22)
+ - `Realizamos una última corrección de los errores. `
+
+### Lanzamiento de la app (Inicio y Fin: 7/11/22 - 7/11/22 )
+ - `Se prueba y verifica que el sistema el completamente funcional para lanzarlo al cliente. `
+
+
+
+
+## `Fin De Las Actividades.`
+
+
 
 # Programacion de fechas y tiempos
 
