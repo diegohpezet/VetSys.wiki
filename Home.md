@@ -31,15 +31,25 @@
 </div>
 
 <div align="center">
+<h1>📝 Tabla de contenidos    </h1>
 
 
-|  📝 Tabla de contenidos         |
-|:---------: |
-| 🏠 [Introduccion](https://github.com/diegohpezet/VetSys/wiki)| 
-| 📋 [Propuesta Del Sistema](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema) |
-| 🧮 [Administracion del proyecto](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto) |
-| 👥[Manual de usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario) |
-| 🛠 [Manual Tecnico](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico) |
+<table>
+  <tbody>
+  <tr>
+ <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki"> 🏠Introduccion </td>
+<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema"> 📋 Propuesta Del Sistema </td>
+<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto">🧮 Administracion del proyecto </td>
+<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario">👥Manual de usuario </td>
+<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico"> 🛠 Manual Tecnico </td>
+
+
+  </tbody>
+</table>
+</div>
+
+
+
 
 
 
