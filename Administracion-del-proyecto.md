@@ -47,7 +47,7 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
  -
 
 ### Analisis (Inicio y Fin: 2/5/22 - 19/5/22)
- - Revisamos las bases de la informacion recopilada para proceder con el proyecto. 
+ - `Revisamos las bases de la informacion recopilada para proceder con el proyecto. `
 
 ### Revision y creacion del Gantt (Inicio y Fin: 20/5/22 - 20/5/22)
 - Revisamos y creamos un diagrama de gantt para el seguimiento del proyecto
