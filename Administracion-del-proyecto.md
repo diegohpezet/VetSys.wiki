@@ -37,14 +37,15 @@ exceda el capital del usuario comun.
 
 
 # Planeacion y control de actividades
+Durante la
 Las tareas fueron distribuidas y divididas de la siguiente manera.
-
-
-![DiagramaPert](https://user-images.githubusercontent.com/56304084/201922741-72795ed1-87cb-4407-9b52-8480bd284df5.png)
-
 
 
 
 # Programacion de fechas y tiempos
+
+## Diagrama de Gantt
 ![Diagrama de Gantt](https://user-images.githubusercontent.com/56304084/201937002-eaac3380-414c-4ad4-8298-cfb3eff15ef6.png)
- 
+
+## Diagrama de Pert
+![DiagramaPert](https://user-images.githubusercontent.com/56304084/201922741-72795ed1-87cb-4407-9b52-8480bd284df5.png)
