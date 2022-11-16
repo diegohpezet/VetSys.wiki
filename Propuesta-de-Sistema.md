@@ -4,7 +4,7 @@
 
 - ## `El Cuando` 
 
-Un `2/5/22`se nos encomendo conformar para la materia de `Modelos y sistemas` en la `Escuela de educacion secundaria tecnica Nº4 de Berazategui` un equipo de trabajo con el objetivo de desarrollar un sistema a eleccion como proyecto general para todo el trancurso del año.
+Un `2/5/22` se nos encomendo conformar para la materia de `Modelos y sistemas` en la `Escuela de educacion secundaria tecnica Nº4 de Berazategui` un equipo de trabajo con el objetivo de desarrollar un sistema a eleccion como proyecto general para todo el trancurso del año.
 
 - ## `El Quienes`
 
@@ -35,7 +35,15 @@ La charla con la familiar nos devolvio el feedback necesario para trabajar:
 De esta manera nacio la idea y conceptualizacion inicial de  **VetSys** como sistema de administracion veterinario.
 
  
-- ## `El Como`
+- ## `El Como` 
+
+Debido a que todos los integrantes ya poseian experiencia previa desarrollando sistemas informaticos `(Especialmente Soluciones Web y Similares)` el como ibamos a realizar
+el sistema estaba bastante claro. 
+
+Se opto por utilizar un enfoque clasico de administracion informatico y persistencia de bases de datos.  mejor conocido como `CRUD (Create, Read, Update and Delete)`.
+El sistema seria desarrollado en base a lenguajes de programacion Web y de manejo de base de datos.
+Del mismo modo todo el trabajo realizado seria registrado, guardado y auditado mediante `GitHub`
+
 
 
 
