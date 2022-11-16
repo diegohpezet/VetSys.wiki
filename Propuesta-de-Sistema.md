@@ -2,6 +2,37 @@
 
 # Resumen Ejecutivo
 
+- ## `El Cuando` 
+
+Un `2/5/22`se nos encomendo conformar para la materia de `Modelos y sistemas` en la `Escuela de educacion secundaria tecnica Nº4 de Berazategui` un equipo de trabajo con el objetivo de desarrollar un sistema a eleccion como proyecto general para todo el trancurso del año.
+
+- ## `El quien`
+
+El equipo rapidamente se organizo y dividio en los siguientes roles:
+
+  > - `Pezet Diego` **Diseño y Programacion.**
+  > - `Santacruz Lucas` **Infraestructura (Hosting, Herramientas, etc) y Documentacion.**
+  > - `de la Cerda Brisa` **Infraestructura (Hosting, Herramientas, etc) y Diseño.**
+  > - `Correia Marcos` **Programacion y Testeo.**
+
+Cada miembro del equipo se acoplo a la tarea que mejor podia realizar priorizando la eficiencia a la hora de trabajar.
+
+- ## `El Que`
+
+Teniendo Conformado el equipo la incognita era clara `¿Que Sistema ibamos a crear?` 
+La respuesta a la pregunta fue dada por nuestro programador principal, el cual propuso crear un sistema enfocado a una veterinaria, el motivo de esta propuesta se debia a que un familiar cercano practicaba esta profesion y en una charla casual con ella surgio el pedido y la oportunidad.
+
+De esta manera nacio la idea y concepto inicial de  **VetSys** como sistema de administracion veterinario.
+
+
+- ## `El Porque`
+
+
+
+
+
+
+
 # Recomendaciones de los analistas
 El equipo de analistas de sistemas recomienda para el correcto funcionamiento y utilizacion del sistema poseer almenos una computadora o laptop estandar y contar con una 
 conexion a internet estable.
@@ -11,7 +42,6 @@ Entre otros requisitos respecto al software es necesario poseer los siguientes p
  - En caso de desear hostear el sistema de manera local [XAMPP](https://www.apachefriends.org/es/index.html) 
  - Instalar un Navegador, de preferencia `Google Chrome/ Mozilla Firefox.`
  - `Visual Studio Code` o cualquier IDE de preferencia en caso de querer manipular las funcionalidades del sistema. 
-
 
 # Diagramacion y Esquemas de estudio
 
