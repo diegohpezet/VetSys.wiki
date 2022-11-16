@@ -23,10 +23,21 @@ Teniendo Conformado el equipo la incognita era clara `¿Que Sistema ibamos a cre
 La respuesta a la pregunta fue dada por nuestro programador principal, el cual propuso crear un sistema enfocado a una veterinaria, el motivo de esta propuesta se debia a que un familiar cercano practicaba esta profesion y en una charla casual con ella surgio el pedido y la oportunidad.
 
 La idea fue rapidamente aceptada por todo el grupo y con ello la planificacion comenzo.
-De esta manera nacio la idea y concepto inicial de  **VetSys** como sistema de administracion veterinario.
+Teniedo cubierto el concepto sobre el cual trabajar, teniamos que pensar `¿Que debia solucinar el sistema?`
+La charla con la familiar nos devolvio el feedback necesario para trabajar:
+
+ > - Optimizar los registros en papel pasandolos al formato digital
+ > - Generar una interaccion directa entre cliente y veterinaria
+ > - Facilitar la tarea de manejar turnos y fichas de pacientes
+ > - Hacer un seguimiento mas agil de pacientes y registros
+
+
+De esta manera nacio la idea y conceptualizacion inicial de  **VetSys** como sistema de administracion veterinario.
 
 
 - ## `El Como`
+
+
 
 
 
