@@ -8,7 +8,7 @@
 ## 📋Propuesta del sistema📋
 
  - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
- - [Recomendaciones de los analistas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
+ - [Recomendaciones de los analistas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#recomendaciones-de-los-analistas)
  - [Esquemas de estudio](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#diagramacion-y-esquemas-de-estudio)
     - [Tecnologias](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#tecnologias)
  - [Alternativas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#alternativas)
@@ -20,13 +20,13 @@
 - [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
 - [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#objetivos-del-sistema)
 - [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
-  - [Tecnica]()
-  - [Operacional]()
-  - [Economica]()
+  - [Tecnica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#tecnica)
+  - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#operacional)
+  - [Economica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#economica)
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
 - [Planeacion y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
 - [Programacion de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
-- [Administracion de los miembros del equipo de analisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#administracion-de-los-miembros-del-equipo-de-analis-de-sistema)
+- [Administracion de los miembros del equipo de analisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#administracion-de-los-miembros-del-equipo-de-analisis-de-sistema)
 
 ## 👥Manual de usuario👥 
 
