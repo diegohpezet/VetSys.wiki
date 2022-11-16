@@ -17,15 +17,16 @@ El equipo rapidamente se organizo y dividio en los siguientes roles:
 
 Cada miembro del equipo se acoplo a la tarea que mejor podia realizar priorizando la eficiencia a la hora de trabajar.
 
-- ## `El Que`
+- ## `El Que y Porque`
 
 Teniendo Conformado el equipo la incognita era clara `¿Que Sistema ibamos a crear?` 
 La respuesta a la pregunta fue dada por nuestro programador principal, el cual propuso crear un sistema enfocado a una veterinaria, el motivo de esta propuesta se debia a que un familiar cercano practicaba esta profesion y en una charla casual con ella surgio el pedido y la oportunidad.
 
+La idea fue rapidamente aceptada por todo el grupo y con ello la planificacion comenzo.
 De esta manera nacio la idea y concepto inicial de  **VetSys** como sistema de administracion veterinario.
 
 
-- ## `El Porque`
+- ## `El Como`
 
 
 
