@@ -127,7 +127,7 @@ Las tareas fueron distribuidas y divididas de la siguiente manera:
 
 # Programacion de fechas y tiempos
 
-Se utilizaron estos 2 metodos para organizar todas las actividades por realizar,  
+Se utilizaron estos 2 metodos para organizar todas las actividades por realizar:
 
 
 ## Diagrama de Gantt
