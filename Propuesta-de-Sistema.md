@@ -6,7 +6,7 @@
 
 Un `2/5/22`se nos encomendo conformar para la materia de `Modelos y sistemas` en la `Escuela de educacion secundaria tecnica Nº4 de Berazategui` un equipo de trabajo con el objetivo de desarrollar un sistema a eleccion como proyecto general para todo el trancurso del año.
 
-- ## `El quien`
+- ## `El Quienes`
 
 El equipo rapidamente se organizo y dividio en los siguientes roles:
 
@@ -34,7 +34,7 @@ La charla con la familiar nos devolvio el feedback necesario para trabajar:
 
 De esta manera nacio la idea y conceptualizacion inicial de  **VetSys** como sistema de administracion veterinario.
 
-
+ 
 - ## `El Como`
 
 
