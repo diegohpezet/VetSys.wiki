@@ -26,10 +26,10 @@ La idea fue rapidamente aceptada por todo el grupo y con ello la planificacion c
 Teniedo cubierto el concepto sobre el cual trabajar, teniamos que pensar `¿Que debia solucinar el sistema?`
 La charla con la familiar nos devolvio el feedback necesario para trabajar:
 
- > - Optimizar los registros en papel pasandolos al formato digital
- > - Generar una interaccion directa entre cliente y veterinaria
- > - Facilitar la tarea de manejar turnos y fichas de pacientes
- > - Hacer un seguimiento mas agil de pacientes y registros
+ > - `Optimizar los registros en papel pasandolos al formato digital.`
+ > - `Generar una interaccion directa entre cliente y veterinaria.`
+ > - `Facilitar la tarea de manejar turnos y fichas de pacientes.`
+ > - `Hacer un seguimiento mas agil de pacientes y registros.`
 
 
 De esta manera nacio la idea y conceptualizacion inicial de  **VetSys** como sistema de administracion veterinario.
