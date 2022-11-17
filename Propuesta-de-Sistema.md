@@ -42,8 +42,8 @@ el sistema estaba bastante claro.
 
 Se opto por utilizar un enfoque clasico de administracion informatico y persistencia de bases de datos.  mejor conocido como `CRUD (Create, Read, Update and Delete)`.
 El sistema seria desarrollado en base a lenguajes de programacion Web y de manejo de base de datos.
-Del mismo modo todo el trabajo realizado seria registrado, guardado y auditado mediante `GitHub`
-
+Del mismo modo todo el trabajo realizado seria registrado, guardado y auditado mediante `GitHub` en un repositorio.
+En cuanto de detalles y funcionalidades futuras o correcciones a implementar contabamos con la asistencia de tanto profesor como cliente.
 
 
 
