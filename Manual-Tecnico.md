@@ -13,7 +13,7 @@ Los archivos se clasifican en función del flujo de los datos o por el modo de a
 
 
 ### `Borrar turnos anteriores` 
-Al cargar la página se borran todos los turnos antiguos, para ahorrar espacio
+ > - Al cargar la página se borran todos los turnos antiguos, para ahorrar espacio
 
 ```php 
 $sql = "DELETE FROM turnos WHERE DATE(start) < CURDATE()";
@@ -27,7 +27,7 @@ $stmt->execute();
 
 ### `Cancelar y aceptar turnos`
 
-Toma el numero de turno y modifica el status de este en la base de datos 
+ > - Toma el numero de turno y modifica el status de este en la base de datos 
 
 ```php 
 //Cancelar y aceptar turnos//
@@ -51,7 +51,7 @@ if (isset($_REQUEST['aceptar'])) {
 ```
 
 ### `Editar Turnos`
-Permite editar los turnos existentes
+ > - Permite editar los turnos existentes
 
 ```php
     if(isset($_POST['editarturno'])){
@@ -78,7 +78,7 @@ Permite editar los turnos existentes
 
 ### `Eliminar Turnos `
 
-Permite eliminar un turno mediante su id
+ > - Permite eliminar un turno mediante su id
 
 ```php
     if(isset($_POST['eliminarturno'])){
@@ -98,7 +98,7 @@ Permite eliminar un turno mediante su id
 
 ### `Display Turnos`
 
-Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
+ > - Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
 
 ```php
 // Display de turnos//
@@ -155,7 +155,7 @@ if ($user['status'] == 0) {
 ```
 
 ### `Crear Turnos`
-Inserta en la tabla `Turnos` los datos designados.
+ > - Inserta en la tabla `Turnos` los datos designados.
 
 ```php
 if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['fecha'])) {
@@ -185,7 +185,7 @@ if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['f
 ## Mascotas 
 
 ### `Insertar Mascotas`
-Crea un entry de mascota en la tabla `Mascotas`
+ > - Crea un entry de mascota en la tabla `Mascotas`
 
 ```php
 //Insertar mascotas
@@ -210,7 +210,7 @@ if (!empty($_POST['nombre']) && !empty($_POST['especie']) && !empty($_POST['sexo
 
 
 ### `Obtener Datos de Mascotas` 
-Obtiene los datos de la tabla `mascotas`.
+ > - Obtiene los datos de la tabla `mascotas`.
 
 ```php
 //Obtener datos de mascotas
@@ -230,7 +230,7 @@ if (is_countable($results_mascotas)) {
 
 ### `Mostrar Informacion de mascotas`
 
-Muestra la informacion de la mascota seleccionada mediante ID
+ > - Muestra la informacion de la mascota seleccionada mediante ID
 ```php
 //Mostrar información de mascota
 if (isset($_GET['datos_mascota'])) {
@@ -247,7 +247,7 @@ if (isset($_GET['datos_mascota'])) {
 ```
 
 ### `Borrar Mascota`
-En base a una ID obtenida por URL borra los datos de la mascota correspondiente.
+ > - En base a una ID obtenida por URL borra los datos de la mascota correspondiente.
 
 ```php 
 if(array_key_exists('deleteBtn', $_POST)) {
@@ -278,7 +278,7 @@ function borrarMascota() {
 
 ### `Crear Fichas`
 
-Inserta en la tabla `fichas` un nuevo registro
+ > - Inserta en la tabla `fichas` un nuevo registro
 
 ```php
 if ($_POST) {php
@@ -303,7 +303,7 @@ if ($_POST) {php
 
 ### `Display Fichas`
 
-Muestra las fichas de las visitas en pantalla
+ > - Muestra las fichas de las visitas en pantalla
 ```php 
 //Display de Fichas
 $data = $_GET['datos_mascota'];
