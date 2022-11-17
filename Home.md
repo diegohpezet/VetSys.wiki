@@ -31,7 +31,7 @@
 </div>
 
 <div align="center">
-<h1>📝 Tabla de contenidos    </h1>
+<h1>📝 Tabla de contenidos  </h1>
 
 
 <table>
