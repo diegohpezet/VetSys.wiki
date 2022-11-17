@@ -1,5 +1,5 @@
-# Introduccion
-El actual documento tiene como objetivo proporcionarle al (Programador/Desarrollador/Analista/Tecnico) un vistazo sobre como funciona el sistema y de que manera esta conformado en caso de que el mismo necesite cualquier tipo de mantenimiento o actualizacion. 
+# Introducción
+El actual documento tiene como objetivo proporcionarle al programador, desarrollador, analista o técnico un vistazo sobre como funciona el sistema y de que manera esta conformado en caso de que el mismo necesite cualquier tipo de mantenimiento o actualización. 
 
 Los flujos determinan el sentido de la comunicación (lectura, escritura, o lectura/escritura), la posibilidad de posicionamiento directo o no en un determinado registro y la forma de operar el archivo. Cerrar el archivo implica cerrar el flujo, por ejemplo.
 
@@ -13,7 +13,7 @@ Los archivos se clasifican en función del flujo de los datos o por el modo de a
 
 
 ### `Borrar turnos anteriores` 
- > - Al cargar la página se borran todos los turnos antiguos, para ahorrar espacio
+ > - Al cargar la página se borran todos los turnos antiguos, para ahorrar espacio.
 
 ```php 
 $sql = "DELETE FROM turnos WHERE DATE(start) < CURDATE()";
@@ -27,7 +27,7 @@ $stmt->execute();
 
 ### `Cancelar y aceptar turnos`
 
- > - Toma el numero de turno y modifica el status de este en la base de datos 
+ > - Toma el número de turno y modifica el status de este en la base de datos.
 
 ```php 
 //Cancelar y aceptar turnos//
@@ -51,7 +51,7 @@ if (isset($_REQUEST['aceptar'])) {
 ```
 
 ### `Editar Turnos`
- > - Permite editar los turnos existentes
+ > - Permite editar los turnos existentes.
 
 ```php
     if(isset($_POST['editarturno'])){
@@ -78,7 +78,7 @@ if (isset($_REQUEST['aceptar'])) {
 
 ### `Eliminar Turnos `
 
- > - Permite eliminar un turno mediante su id
+ > - Permite eliminar un turno mediante su id.
 
 ```php
     if(isset($_POST['eliminarturno'])){
@@ -98,7 +98,7 @@ if (isset($_REQUEST['aceptar'])) {
 
 ### `Display Turnos`
 
- > - Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
+ > - Muestra los turnos de las mascotas del cliente llamándolos desde la base de datos Tabla `Turnos`.
 
 ```php
 // Display de turnos//
@@ -185,7 +185,7 @@ if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['f
 ## Mascotas 
 
 ### `Insertar Mascotas`
- > - Crea un entry de mascota en la tabla `Mascotas`
+ > - Crea un entry de mascota en la tabla `Mascotas`.
 
 ```php
 //Insertar mascotas
@@ -228,9 +228,9 @@ if (is_countable($results_mascotas)) {
 } 
 ```
 
-### `Mostrar Informacion de mascotas`
+### `Mostrar Información de mascotas`
 
- > - Muestra la informacion de la mascota seleccionada mediante ID
+ > - Muestra la información de la mascota seleccionada mediante ID.
 ```php
 //Mostrar información de mascota
 if (isset($_GET['datos_mascota'])) {
@@ -278,7 +278,7 @@ function borrarMascota() {
 
 ### `Crear Fichas`
 
- > - Inserta en la tabla `fichas` un nuevo registro
+ > - Inserta en la tabla `fichas` un nuevo registro.
 
 ```php
 if ($_POST) {php
@@ -303,7 +303,7 @@ if ($_POST) {php
 
 ### `Display Fichas`
 
- > - Muestra las fichas de las visitas en pantalla
+ > - Muestra las fichas de las visitas en pantalla.
 ```php 
 //Display de Fichas
 $data = $_GET['datos_mascota'];
@@ -325,7 +325,11 @@ if (count($results) > 0) {
 }
 ```
 
-# Administracion
+# Administración
 
 d
 # Extras
+
+En síntesis, el programa cuenta con las funciones necesarias para que funcione correctamente. A su vez, estas funciones están bien detalladas para que su edición sea lo más amena posible.
+La mayoría de las funciones se basan en la metodología CRUD (En español crear, visualizar, cargar y borrar respectivamente) de los sitios dinámicos.
+Para finalizar, es importante recordar que para la correcta edición del programa, se necesita hacer uso de un editor de código especializado.
