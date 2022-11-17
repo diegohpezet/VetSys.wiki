@@ -53,6 +53,17 @@ Como desplegar la pagina paso por paso.
 
 ## `Crear usuario`
 
+> 1. - `Estando en el menu de inicio nos dirigimos a la pestaña de iniciar sesion`
+![1](https://user-images.githubusercontent.com/56304084/202581746-f6e13ba1-8a4b-4af5-aa68-3880f3355a01.png)
+
+> 2. - `Entramos en Register`
+![Captura1](https://user-images.githubusercontent.com/56304084/202581954-20090ba8-d079-4346-a3fe-da2fcd8c73fa.PNG)
+
+> 3. - `Cargamos nuestros datos`
+![asdasdasdasd](https://user-images.githubusercontent.com/56304084/202582773-68c52f54-7a2b-4e64-bb17-30e4c52dd8e2.png)
+
+> 4. - `Y hecho esto podremos Iniciar Sesion`
+
 ## `Cargar Mascotas`
 
 ## `Sacar Turno`
