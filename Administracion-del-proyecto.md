@@ -11,11 +11,11 @@ De ese modo comenzamos con el desarrollo del sistema acatando la **Oportunidad I
 
 Teniendo conceptualizados el accionar que debiamos llevar nos propusimos cumplir con las siguientes funcionalidades y objetivos para el sistema.
 
- - Permitir Leer Borrar Editar y Crear registros.
- - Brindarle al usuario una interaccion mas directa con la veterinaria.
- - Permitirle a la administradora organizar de manera mas eficiente tanto turnos como pacientes.
- - Briindar la posibilidad de crear fichas para hacer un seguimiento de los pacientes.
- - Ofrecerle al usuario un calendario para estar pendiente de los tiempos de la veterinaria.
+   > - ` Permitir Leer Borrar Editar y Crear registros.`
+   > - `Brindarle al usuario una interaccion mas directa con la veterinaria.`
+   > - `Permitirle a la administradora organizar de manera mas eficiente tanto turnos como pacientes.`
+   > - `Briindar la posibilidad de crear fichas para hacer un seguimiento de los pacientes.`
+   > - `Ofrecerle al usuario un calendario para estar pendiente de los tiempos de la veterinaria.`
 
 # Viabilidad
 Al tratarse del desarrollo de un sistema de administracion de datos y debido a la experiencia previa del equipo en el desarrollo de software, el proyecto es completamente viable de realizar pudiendo proyectarse por parte del equipo hasta su completa terminacion.
