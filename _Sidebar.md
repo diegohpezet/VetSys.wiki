@@ -1,5 +1,5 @@
 
-# 📚Documentacion📚
+# 📚Documentación📚
 
 
 ## [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
@@ -19,7 +19,7 @@
  - [Resumen de la propuesta](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#conclusion-de-la-propuesta)
 
 
-## 🧮Administracion del proyecto🧮
+## 🧮Administración del proyecto🧮
 
 - [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
 - [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#objetivos-del-sistema)
@@ -28,9 +28,9 @@
   - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#operacional)
   - [Economica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#economica)
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
-- [Planeacion y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
-- [Programacion de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
-- [Administracion de los miembros del equipo de analisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#administracion-de-los-miembros-del-equipo-de-analisis-de-sistema)
+- [Planeación y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
+- [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
+- [Administración de los miembros del equipo de análisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#administracion-de-los-miembros-del-equipo-de-analisis-de-sistema)
 
 ## 👥Manual de usuario👥 
 
@@ -39,7 +39,7 @@
  - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
  - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Extras)
 
-## 🛠Manual Tecnico🛠 
+## 🛠Manual Técnico🛠 
 
 - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introduccion)
 - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
