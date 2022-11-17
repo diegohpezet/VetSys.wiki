@@ -37,7 +37,7 @@ La charla con la familiar nos devolvió el 'feedback' necesario para trabajar:
 De esta manera nació la idea y conceptualización inicial de  **VetSys** como sistema de administración veterinario.
 
  
-- ## `El cmo` 
+- ## `El cómo` 
 
 Debido a que todos los integrantes ya poseían experiencia previa desarrollando sistemas informáticos `(Especialmente Soluciones Web y Similares)` el como íbamos a realizar
 el sistema estaba bastante claro. 
