@@ -49,10 +49,6 @@ En cuanto de detalles y funcionalidades futuras o correcciones a implementar con
 
 
 
-
-
-
-
 # Recomendaciones de los analistas
 El equipo de analistas de sistemas recomienda para el correcto funcionamiento y utilizacion del sistema poseer almenos una computadora o laptop estandar y contar con una 
 conexion a internet estable.
@@ -119,3 +115,14 @@ En los 3 casos costos y beneficios no cambiarian en nada con los ya propuestos, 
 
 
 # Conclusion de la propuesta
+
+Para concluir con esta parte de la documentacion, teniendo en cuenta todo lo anteriormente planteado, se nos deja en claro que en su totalidad el sistema fue desarrollado correctamente
+y del mismo modo pudo ser implementado en su entorno correspondiente si mayores complicaciones.
+
+Por tanto se concluye que VetSys es:
+
+- [x] Confiable y seguro con los datos.
+- [x] Agil y optimo para el manejo de registros
+- [x] Completo y Intuitivo con los usuarios comunes.
+- [x] Util y Practico para la veterinaria.
+- [x] Funcional en varios ecosistemas.
