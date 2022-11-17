@@ -1,6 +1,6 @@
 
 # Introduccion
-Primera pantallazo sobre todo lo que conforma al sistema `VetSys`
+Documentacion conformada por varios de los puntos que son parte de `VetSys` en la totalidad de su sistema.
 
 # Resumen Ejecutivo
 
