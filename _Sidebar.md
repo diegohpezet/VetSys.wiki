@@ -26,7 +26,7 @@
 - [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
   - [Tecnica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#tecnica)
   - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#operacional)
-  - [Economica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#economica)
+  - [Económica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#economica)
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
 - [Planeación y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
 - [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
