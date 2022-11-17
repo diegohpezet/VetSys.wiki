@@ -1,4 +1,6 @@
 
+# Introduccion
+Primera pantallazo sobre todo lo que conforma al sistema `VetSys`
 
 # Resumen Ejecutivo
 
@@ -119,7 +121,7 @@ En los 3 casos costos y beneficios no cambiarian en nada con los ya propuestos, 
 Para concluir con esta parte de la documentacion, teniendo en cuenta todo lo anteriormente planteado, se nos deja en claro que en su totalidad el sistema fue desarrollado correctamente
 y del mismo modo pudo ser implementado en su entorno correspondiente si mayores complicaciones.
 
-Por tanto se concluye que VetSys es:
+Por tanto se concluye que `VetSys` es:
 
 - [x] Confiable y seguro con los datos.
 - [x] Agil y optimo para el manejo de registros
