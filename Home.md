@@ -24,7 +24,7 @@
 
 ***
 
-**Toda la documentacion correspondiente al sistema se encuentra archivada en esta Wiki.**
+**Toda la documentación correspondiente al sistema se encuentra archivada en esta Wiki.**
 
 ***
 
@@ -39,9 +39,9 @@
   <tr>
  <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki"> 🏠Inicio </td>
 <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema"> 📋 Propuesta Del Sistema </td>
-<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto">🧮 Administracion del proyecto </td>
+<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto">🧮 Administración del proyecto </td>
 <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario">👥Manual de usuario </td>
-<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico"> 🛠 Manual Tecnico </td>
+<td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico"> 🛠 Manual Técnico </td>
 
 
   </tbody>
