@@ -37,7 +37,7 @@
 <table>
   <tbody>
   <tr>
- <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki"> 🏠Introduccion </td>
+ <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki"> 🏠Inicio </td>
 <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema"> 📋 Propuesta Del Sistema </td>
 <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto">🧮 Administracion del proyecto </td>
 <td align="center"> <a href="https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario">👥Manual de usuario </td>
