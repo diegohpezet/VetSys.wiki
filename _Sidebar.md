@@ -21,30 +21,30 @@
 
 ## 🧮Administración del proyecto🧮
 
-- [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#oportunidad-inicial)
-- [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#objetivos-del-sistema)
+- [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administración-del-proyecto#oportunidad-inicial)
+- [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administración-del-proyecto#objetivos-del-sistema)
 - [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
-  - [Tecnica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#tecnica)
+  - [Técnica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#tecnica)
   - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#operacional)
   - [Económica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#economica)
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
 - [Planeación y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
-- [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programacion-de-fechas-y-tiempos)
+- [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programación-de-fechas-y-tiempos)
 - [Administración de los miembros del equipo de análisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#administracion-de-los-miembros-del-equipo-de-analisis-de-sistema)
 
 ## 👥Manual de usuario👥 
 
- - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introduccion)
- - [Instalacion](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalacion)
+ - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introducción)
+ - [Instalación](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalación)
  - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
  - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Extras)
 
 ## 🛠Manual Técnico🛠 
 
-- [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introduccion)
+- [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introducción)
 - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
     - [Turnos](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
     - [Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
     - [Fichas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
-- [Admnistracion](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administracion)
+- [Admnistración](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administración)
 - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#extras)
