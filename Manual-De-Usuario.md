@@ -53,7 +53,7 @@ Como desplegar la pagina paso por paso.
 En este apartado se explicara al usuario comun como utilizar las funcionalidades principales del sistema que esten orientadas a los mismos.
 
 - ## `Crear usuario`
-
+Como crear un usuario dentro del sistema.
 > 1. - `Estando en el menu de inicio nos dirigimos a la pestaña de iniciar sesion`
 ![1](https://user-images.githubusercontent.com/56304084/202581746-f6e13ba1-8a4b-4af5-aa68-3880f3355a01.png)
 
@@ -66,6 +66,7 @@ En este apartado se explicara al usuario comun como utilizar las funcionalidades
 > 4. - `Y hecho esto podremos Iniciar Sesion`
 
 - ## `Cargar Mascotas`
+Como registrar mascotas dentro del sistema.
 
 > 1. - `Iniciamos Sesion con el usuario anteriormente creado y nos dirigimos al apartado de mascotas` 
 ![asdasdasdas](https://user-images.githubusercontent.com/56304084/202584524-2c0f725c-4417-43ba-92ba-164ef153ee04.png)
@@ -80,6 +81,13 @@ En este apartado se explicara al usuario comun como utilizar las funcionalidades
 ![asdasdasdxczxc](https://user-images.githubusercontent.com/56304084/202584573-785d7480-49ea-401e-b87e-ae3fda802219.png)
 
 - ## `Sacar Turno`
+Como sacar turno dentro del sistema.
+
+> 1. - `Ingresamos en sacar turno dentro del menu principal.`
+
+> 2. - `Rellenamos con los datos correspondientes.`
+
+> 3. - `Y una vez hecho esto tendremos nuestra solicitud de turno hecha.`
 
 - ## `Ver Precios`
 
