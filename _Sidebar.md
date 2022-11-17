@@ -6,7 +6,7 @@
 
 
 ## 📋Propuesta del sistema📋
- - [Introduccion](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#introduccion)
+ - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#introduccion)
  - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
    - [El Cuando](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-cuando)
    - [El Quienes](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-quien)
