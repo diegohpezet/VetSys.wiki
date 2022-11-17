@@ -12,7 +12,7 @@ Los archivos se clasifican en función del flujo de los datos o por el modo de a
 - A continuacion se repasaran las principales dentro del programa 
 
 
-<h3>Borrar turnos anteriores</h3>
+### `Borrar turnos anteriores` 
 Al cargar la página se borran todos los turnos antiguos, para ahorrar espacio
 
 ```php 
@@ -25,7 +25,7 @@ $stmt->execute();
 
 ## Turnos 
 
-<h3>Cancelar y aceptar turnos</h3>
+### `Cancelar y aceptar turnos`
 
 Toma el numero de turno y modifica el status de este en la base de datos 
 
@@ -50,8 +50,7 @@ if (isset($_REQUEST['aceptar'])) {
 
 ```
 
-<h3>Editar Turnos</h3>
-
+### `Editar Turnos`
 Permite editar los turnos existentes
 
 ```php
@@ -77,7 +76,7 @@ Permite editar los turnos existentes
     }
 ```
 
-<h3> Eliminar Turnos </h3>
+### `Eliminar Turnos `
 
 Permite eliminar un turno mediante su id
 
@@ -97,7 +96,7 @@ Permite eliminar un turno mediante su id
     }
 ```
 
-<h3> Display Turnos </h3>
+### `Display Turnos`
 
 Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
 
@@ -155,7 +154,7 @@ if ($user['status'] == 0) {
 }
 ```
 
-<h3> Crear Turnos</h3>
+### `Crear Turnos`
 Inserta en la tabla `Turnos` los datos designados.
 
 ```php
@@ -185,7 +184,7 @@ if (!empty($_POST['id_mascota']) && !empty($_POST['asunto']) && !empty($_POST['f
 ```
 ## Mascotas 
 
-<h3> Insertar Mascotas </h3>
+### `Insertar Mascotas`
 Crea un entry de mascota en la tabla `Mascotas`
 
 ```php
@@ -210,7 +209,7 @@ if (!empty($_POST['nombre']) && !empty($_POST['especie']) && !empty($_POST['sexo
 ```
 
 
-<h3> Obtener Datos de Mascotas </h3> 
+### `Obtener Datos de Mascotas` 
 Obtiene los datos de la tabla `mascotas`.
 
 ```php
@@ -229,7 +228,7 @@ if (is_countable($results_mascotas)) {
 } 
 ```
 
-<h3> Mostrar Informacion de mascotas </h3>
+### `Mostrar Informacion de mascotas`
 
 Muestra la informacion de la mascota seleccionada mediante ID
 ```php
@@ -247,7 +246,7 @@ if (isset($_GET['datos_mascota'])) {
     }
 ```
 
-<h3>Borrar Mascota</h3>
+### `Borrar Mascota`
 En base a una ID obtenida por URL borra los datos de la mascota correspondiente.
 
 ```php 
@@ -277,7 +276,7 @@ function borrarMascota() {
 
 ## Fichas 
 
-<h3>Crear Fichas</h3>
+### `Crear Fichas`
 
 Inserta en la tabla `fichas` un nuevo registro
 
@@ -302,7 +301,7 @@ if ($_POST) {php
 }
 ```
 
-<h3> Display Fichas </h3>
+### `Display Fichas`
 
 Muestra las fichas de las visitas en pantalla
 ```php 
