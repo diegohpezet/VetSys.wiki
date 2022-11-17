@@ -8,10 +8,10 @@
 ## 📋Propuesta del sistema📋
  - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#introduccion)
  - [Resumen Ejecutivo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#resumen-ejecutivo)
-   - [El Cuando](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-cuando)
+   - [El Cuándo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-cuando)
    - [El Quienes](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-quien)
-   - [El Que y Porque](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-que-y-porque)
-   - [El Como](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-como)
+   - [El Qué y Por qué](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-que-y-porque)
+   - [El Cómo](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#el-como)
  - [Recomendaciones de los analistas](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#recomendaciones-de-los-analistas)
  - [Esquemas de estudio](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#diagramacion-y-esquemas-de-estudio)
     - [Tecnologias](https://github.com/diegohpezet/VetSys/wiki/Propuesta-de-Sistema#tecnologias)
