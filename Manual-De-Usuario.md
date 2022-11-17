@@ -50,6 +50,7 @@ Como desplegar la pagina paso por paso.
 
 
 # Uso
+En este apartado se explicara al usuario comun como utilizar las funcionalidades principales del sistema que esten orientadas a los mismos.
 
 ## `Crear usuario`
 
@@ -65,6 +66,14 @@ Como desplegar la pagina paso por paso.
 > 4. - `Y hecho esto podremos Iniciar Sesion`
 
 ## `Cargar Mascotas`
+
+> 1. - `Iniciamos Sesion con el usuario anteriormente creado y nos dirigimos al apartado de mascotas` 
+
+> 2. - `Dentro de este apartado seleccionamos la opcion de ingresar mascotas`
+
+> 3. - `Añadimos los datos de nuestra mascota`
+
+> 4. - `Y una vez confirmado tendremos a nuestra mascota registrada`
 
 ## `Sacar Turno`
 
