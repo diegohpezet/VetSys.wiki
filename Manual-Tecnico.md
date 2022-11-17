@@ -50,7 +50,55 @@ if (isset($_REQUEST['aceptar'])) {
 
 ```
 
+<h3>Editar Turnos</h3>
+
+Permite editar los turnos existentes
+
+```php
+    if(isset($_POST['editarturno'])){
+
+        $mascota = $conn->prepare("SELECT nombre FROM mascotas WHERE id_mascota = ".$_POST['id_mascota']."");
+        $mascota->execute();
+        $nombre = $mascota->fetchColumn();
+        
+        $update = $conn->prepare("UPDATE `turnos` SET `title`=:title,`asunto`=:especialidad,`id_mascota`=:id_mascotas,`mascota`=:mascota,`start`=:fecha WHERE id=:id ");
+        $update->bindparam(':id', $_GET['turno_id']);
+        $update->bindparam(':mascota', $nombre);
+        $update->bindparam(':especialidad', $_POST['especialidad']);
+        $update->bindparam(':fecha', $_POST['fecha']);
+        $update->bindparam(':id_mascotas', $_POST['id_mascota']);
+        $update->bindValue(':title',$nombre.' | '.$_POST['especialidad']);
+        
+       // varificacion de la actualización
+        if($update->execute()){
+            header('refresh');
+            $mensaje="Actualizacion exitosa";
+        }
+    }
+```
+
+<h3> Eliminar Turnos </h3>
+
+Permite eliminar un turno mediante su id
+
+```php
+    if(isset($_POST['eliminarturno'])){
+        // Obtener la id del turno seleccionado para eliminarlo
+        $id=$_GET['turno_id'];
+       //Ejecutando la eliminación de la tabla turnos
+        $drop = $conn->prepare("DELETE FROM turnos where id='$id' ");
+        
+        
+       // Verificacion de la eliminación
+        if($drop->execute()){
+            header('Location: medsys.php');
+            $mensaje="Eliminación exitosa";
+        }
+    }
+```
+
 <h3> Display Turnos </h3>
+
 Muestra los turnos de las mascotas del cliente llamandolos desde la base de datos Tabla `Turnos`
 
 ```php
