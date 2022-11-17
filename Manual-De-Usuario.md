@@ -51,11 +51,15 @@ Como desplegar la pagina paso por paso.
 
 # Uso
 
+## `Crear usuario`
 
+## `Cargar Mascotas`
 
+## `Sacar Turno`
 
+## `Ver Precios`
 
-
+## `Solicitar Cambio de fecha`
 
 
 
