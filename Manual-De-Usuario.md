@@ -91,6 +91,10 @@ Como sacar turno dentro del sistema.
 
 - ## `Ver Precios`
 
+> 1. - `Para poder visualizar los precios simplemente debemos ingresar en la pestaña del mismo nombre.`
+
+> 2. - `Los precios seran actualizados conforme a las preferencias de la veterinaria.`
+
 - ## `Solicitar Cambio de fecha`
 
 
