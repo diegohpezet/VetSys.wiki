@@ -23,16 +23,16 @@
 
 ## 🧮Administración del proyecto🧮
 
-- [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administración-del-proyecto#oportunidad-inicial)
-- [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administración-del-proyecto#objetivos-del-sistema)
-- [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#viabilidad)
-  - [Técnica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#tecnica)
-  - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#operacional)
-  - [Económica](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#economica)
-- [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#necesidades-del-hardware-y-software)
+- [Oportunidad Inicial](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#oportunidad-inicial-y-inicio-del-proyecto)
+- [Objetivos del sistema](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#objetivos-del-sistema)
+- [Viabilidad](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#viabilidad)
+  - [Técnica](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#t%C3%A9cnica-)
+  - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#operacional)
+  - [Económica](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#econ%C3%B3mica)
+- [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#necesidades-del-hardware-y-software)
 - [Planeación y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
-- [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#programación-de-fechas-y-tiempos)
-- [Administración de los miembros del equipo de análisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#administracion-de-los-miembros-del-equipo-de-analisis-de-sistema)
+- [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#programaci%C3%B3n-de-fechas-y-tiempos)
+- [Administración de los miembros del equipo de análisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#administraci%C3%B3n-de-los-miembros-del-equipo-de-an%C3%A1lisis-de-sistema)
 
 ## 👥Manual de usuario👥 
 
