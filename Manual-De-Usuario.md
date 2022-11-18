@@ -84,10 +84,14 @@ Como registrar mascotas dentro del sistema.
 Como sacar turno dentro del sistema.
 
 > 1. - `Ingresamos en sacar turno dentro del menu principal.`
+![Captura](https://user-images.githubusercontent.com/56304084/202585458-f59ea316-4e32-405a-a066-14d7231fdd54.PNG)
 
 > 2. - `Rellenamos con los datos correspondientes.`
+![image (5)](https://user-images.githubusercontent.com/56304084/202585483-5bbad972-b8af-4150-904e-d9e0a1040d5f.png)
 
 > 3. - `Y una vez hecho esto tendremos nuestra solicitud de turno hecha.`
+![image (1)](https://user-images.githubusercontent.com/56304084/202585496-cd574d2f-1e23-4f0b-80a1-a162c109d7a4.png)
+
 
 - ## `Ver Precios`
 
