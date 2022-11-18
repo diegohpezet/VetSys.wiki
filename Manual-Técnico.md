@@ -322,7 +322,7 @@ if (count($results) > 0) {
 
 # Administración
 
-Como desempeñar las funciones del administrador correctamente.
+Paso a paso del como desempeñar las funciones del administrador correctamente.
 
 > `Usuario Admin:12345678`
 > `Contraseña Admin:1234`
