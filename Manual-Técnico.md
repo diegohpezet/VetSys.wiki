@@ -326,8 +326,16 @@ if (count($results) > 0) {
 ```
 
 # Administración
+Como desempeñar las funciones del administrador correctamente.
 
-d
+- ## ``
+
+- ## ``
+
+- ## ``
+
+- ## ``
+
 # Extras
 
 En síntesis, el programa cuenta con las funciones necesarias para que funcione correctamente. A su vez, estas funciones están bien detalladas para que su edición sea lo más amena posible.
