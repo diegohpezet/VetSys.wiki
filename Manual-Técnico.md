@@ -321,9 +321,23 @@ if (count($results) > 0) {
 ```
 
 # Administración
+
 Como desempeñar las funciones del administrador correctamente.
 
-- ## ``
+> `Usuario Admin:12345678`
+> `Contraseña Admin:1234`
+
+- ## `Asignar Turnos`
+
+> 1. - `Ingresamos con el usuario Admin y nos posicionamos en el menu principal.`
+
+> 2. - `Nos dirigimos a la pestaña de asignar turnos.`
+
+> 3. - `Seleccionamos el cliente/usuario al que se le asignara el turno.`
+
+> 4. - `Rellenamos con los datos correspondientes.`
+
+> 5. - `El turno entonces sera confirmado y asignado`
 
 - ## ``
 
