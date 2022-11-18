@@ -98,11 +98,10 @@ Como sacar turno dentro del sistema.
 > 1. - `Para poder visualizar los precios simplemente debemos ingresar en la pestaña del mismo nombre.`
 ![Sin título](https://user-images.githubusercontent.com/56304084/202585935-b316d684-4d26-4f6b-90ad-972b367be4a5.png)
 
-> 2. - `Los precios seran actualizados conforme a las preferencias de la veterinaria.`
+> 2. - `Los precios serán actualizados conforme a las preferencias de la veterinaria.`
 ![image](https://user-images.githubusercontent.com/56304084/202586004-a66e1bc2-dd37-4cca-8bee-52a99cf50e3b.png)
 
 - ## `Solicitar Cambio de fecha`
-
 
 
 
