@@ -388,7 +388,7 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 ![4](https://user-images.githubusercontent.com/56304084/202606307-fb9cf9aa-baa9-45fd-b25f-0c53bde95461.png)
 
 > 5. - `Se podrá entonces visualizar la ficha creada.`
-![5](https://user-images.githubusercontent.com/101751763/202608677-d3e45018-50f4-4309-97a6-bbe7a20c1e6c.png)
+![5](https://user-images.githubusercontent.com/101751763/202611255-c623db85-b409-49a3-8cb7-116431174ac1.png)
 
 - ## `Crear Mascota`
 
