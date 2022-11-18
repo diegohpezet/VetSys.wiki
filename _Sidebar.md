@@ -1,7 +1,8 @@
 
 ![BAN234234234NER](https://user-images.githubusercontent.com/56304084/202589460-ba37ca84-5352-4e87-b516-139554c50274.png)
 
-# 📚Documentación📚
+ <h1 align="center"> 📚Documentación📚 </h1>
+
 
 
 ## [🏠Inicio🏠](https://github.com/diegohpezet/VetSys/wiki)
