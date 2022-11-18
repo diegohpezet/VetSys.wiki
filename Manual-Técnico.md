@@ -344,7 +344,15 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 > 5. - `El turno entonces sera confirmado y asignado`
 ![5](https://user-images.githubusercontent.com/56304084/202596889-3115bc96-09d5-4101-961a-020da75b41a7.png)
 
-- ## ``
+- ## `Editar Turnos`
+
+> 1. - `Nos dirigimos a la pestaña de editar turnos`
+
+> 2. - `Seleccionamos el cliente/usuario al que se le editara el turno`
+
+> 3. - `Cambiamos los datos correspondientes.`
+
+> 4. - `El turno entonces sera actualizado`
 
 - ## ``
 
