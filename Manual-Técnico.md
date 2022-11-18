@@ -330,14 +330,19 @@ Como desempeñar las funciones del administrador correctamente.
 - ## `Asignar Turnos`
 
 > 1. - `Ingresamos con el usuario Admin y nos posicionamos en el menu principal.`
+![1](https://user-images.githubusercontent.com/56304084/202596857-ef1fa9c3-be17-498f-bb5a-556eeba1b450.png)
 
 > 2. - `Nos dirigimos a la pestaña de asignar turnos.`
+![2](https://user-images.githubusercontent.com/56304084/202596866-0cf2aa92-d7c1-447b-be97-1fe754b9a4c9.png)
 
 > 3. - `Seleccionamos el cliente/usuario al que se le asignara el turno.`
+![3](https://user-images.githubusercontent.com/56304084/202596868-a754a1f2-6bf8-4a22-80f5-a162acb0e241.png)
 
 > 4. - `Rellenamos con los datos correspondientes.`
+![4](https://user-images.githubusercontent.com/56304084/202596882-7138565e-cec6-47b0-8499-3a8101393d24.png)
 
 > 5. - `El turno entonces sera confirmado y asignado`
+![5](https://user-images.githubusercontent.com/56304084/202596889-3115bc96-09d5-4101-961a-020da75b41a7.png)
 
 - ## ``
 
