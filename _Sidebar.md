@@ -48,10 +48,10 @@
 
 ## 🛠Manual Técnico🛠 
 
-- [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introducci%C3%B3n)
-- [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
-  - [Turnos](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
-  - [Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
-  - [Fichas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#fichas)
-- [Admnistración](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#administración)
-- [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#extras)
+- [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#introducci%C3%B3n)
+- [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#funciones)
+  - [Turnos](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#turnos)
+  - [Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#mascotas)
+  - [Fichas](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#fichas)
+- [Admnistración](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#administraci%C3%B3n)
+- [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#extras)
