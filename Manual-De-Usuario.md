@@ -1,10 +1,10 @@
-# Introduccion
-El actual documento tiene como objetivo proporcionarle al usuario comun del sistema una guia sobre como desplegar y instalar el sistema en su totalidad asi como tambien proporcionarle una guia sobre como usarlo.
-# Instalacion
+# Introducción
+El actual documento tiene como objetivo proporcionarle al usuario común del sistema una guía sobre como desplegar y instalar el sistema en su totalidad así como también proporcionarle una guía sobre como usarlo.
+# Instalación
 
 Como desplegar la pagina paso por paso.
 
-1. `Descargamos la aplicacion desde el repositorio`
+1. `Descargamos la aplicación desde el repositorio`
 
   ![Step1](https://imgur.com/YnZeCKs.png)
 
@@ -42,7 +42,7 @@ Como desplegar la pagina paso por paso.
  ![Step8b](https://imgur.com/N2d1OR3.png)
  ![Step8c](https://imgur.com/jShQV0K.png)
 
-9. `Abrimos la aplicacion dirigiendonos al siguiente directorio`
+9. `Abrimos la aplicación dirigiéndonos al siguiente directorio`
   ```
   http://localhost/Medsys-main/index.php
   ```
@@ -50,11 +50,11 @@ Como desplegar la pagina paso por paso.
 
 
 # Uso
-En este apartado se explicara al usuario comun como utilizar las funcionalidades principales del sistema que esten orientadas a los mismos.
+En este apartado se explicara al usuario común como utilizar las funcionalidades principales del sistema que estén orientadas a los mismos.
 
 - ## `Crear usuario`
 Como crear un usuario dentro del sistema.
-> 1. - `Estando en el menu de inicio nos dirigimos a la pestaña de iniciar sesion`
+> 1. - `Estando en el menú de inicio nos dirigimos a la pestaña de iniciar sesión`
 ![1](https://user-images.githubusercontent.com/56304084/202581746-f6e13ba1-8a4b-4af5-aa68-3880f3355a01.png)
 
 > 2. - `Entramos en Register`
@@ -63,15 +63,15 @@ Como crear un usuario dentro del sistema.
 > 3. - `Cargamos nuestros datos`
 ![asdasdasdasd](https://user-images.githubusercontent.com/56304084/202582773-68c52f54-7a2b-4e64-bb17-30e4c52dd8e2.png)
 
-> 4. - `Y hecho esto podremos Iniciar Sesion`
+> 4. - `Y hecho esto podremos Iniciar Sesión`
 
 - ## `Cargar Mascotas`
 Como registrar mascotas dentro del sistema.
 
-> 1. - `Iniciamos Sesion con el usuario anteriormente creado y nos dirigimos al apartado de mascotas` 
+> 1. - `Iniciamos Sesión con el usuario anteriormente creado y nos dirigimos al apartado de mascotas` 
 ![asdasdasdas](https://user-images.githubusercontent.com/56304084/202584524-2c0f725c-4417-43ba-92ba-164ef153ee04.png)
 
-> 2. - `Dentro de este apartado seleccionamos la opcion de ingresar mascotas`
+> 2. - `Dentro de este apartado seleccionamos la opción de ingresar mascotas`
 ![a](https://user-images.githubusercontent.com/56304084/202584430-7d6a72cf-c3b5-4449-9e8e-2bfe44ac89b1.png)
 
 > 3. - `Añadimos los datos de nuestra mascota`
@@ -83,7 +83,7 @@ Como registrar mascotas dentro del sistema.
 - ## `Sacar Turno`
 Como sacar turno dentro del sistema.
 
-> 1. - `Ingresamos en sacar turno dentro del menu principal.`
+> 1. - `Ingresamos en sacar turno dentro del menú principal.`
 ![Captura](https://user-images.githubusercontent.com/56304084/202585458-f59ea316-4e32-405a-a066-14d7231fdd54.PNG)
 
 > 2. - `Rellenamos con los datos correspondientes.`
@@ -107,3 +107,5 @@ Como sacar turno dentro del sistema.
 
 
 # Extras
+Este manual tiene detallados los pasos a seguir para poder disfrutar de las funcionalidades del programa.
+Como recordatorio, deberán contar previamente con XAMPP para poder instalar correctamente los archivos.
