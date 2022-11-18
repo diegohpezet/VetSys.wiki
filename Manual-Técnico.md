@@ -347,12 +347,16 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 - ## `Editar Turnos`
 
 > 1. - `Nos dirigimos a la pestaña de editar turnos`
+![1](https://user-images.githubusercontent.com/56304084/202598667-4623bd77-5d5d-4669-8199-b5cf0ab9a927.png)
 
 > 2. - `Seleccionamos el cliente/usuario al que se le editara el turno`
+![2](https://user-images.githubusercontent.com/56304084/202598676-5100ba0d-953c-4f74-b72c-a175dbfc6e21.png)
 
 > 3. - `Cambiamos los datos correspondientes.`
+![3](https://user-images.githubusercontent.com/56304084/202598687-cc82632e-3600-4e9e-8c02-666a03648ff1.png)
 
 > 4. - `El turno entonces sera actualizado`
+![4](https://user-images.githubusercontent.com/56304084/202598702-d08519d1-2113-4b51-8e05-a4859aea6494.png)
 
 - ## ``
 
