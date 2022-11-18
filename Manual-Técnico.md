@@ -1,11 +1,6 @@
 # Introducción
 El actual documento tiene como objetivo proporcionarle al programador, desarrollador, analista o técnico un vistazo sobre como funciona el sistema y de que manera esta conformado en caso de que el mismo necesite cualquier tipo de mantenimiento o actualización. 
 
-Los flujos determinan el sentido de la comunicación (lectura, escritura, o lectura/escritura), la posibilidad de posicionamiento directo o no en un determinado registro y la forma de operar el archivo. Cerrar el archivo implica cerrar el flujo, por ejemplo.
-
-Los archivos se clasifican en función del flujo de los datos o por el modo de acceso a los datos del archivo. En función de la dirección del flujo de los datos son de:
-
-
 # Funciones 
 
 - Las variables de las funciones son extraidas de la base de datos `MedSys.sql` y de los POST dentro del codigo
