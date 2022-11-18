@@ -37,6 +37,11 @@
  - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introducción)
  - [Instalación](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalación)
  - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
+    - [Crear usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#crear-usuario)
+    - [Cargar Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#cargar-mascotas)
+    - [Sacar Turno](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#sacar-turno)
+    - [Ver Precios](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#ver-precios)
+    - [Solicitar Cambio de fecha](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#solicitar-cambio-de-fecha)
  - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Extras)
 
 ## 🛠Manual Técnico🛠 
