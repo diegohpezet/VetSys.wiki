@@ -4,11 +4,11 @@ El actual documento tiene como objetivo proporcionarle al usuario común del sis
 
 Como desplegar la pagina paso por paso.
 
-1. `Descargamos la aplicación desde el repositorio`
+1. `Descargamos la aplicación desde el repositorio.`
 
   ![Step1](https://imgur.com/YnZeCKs.png)
 
-2. `Extraemos el archivo`
+2. `Extraemos el archivo.`
 
   ![Step2](https://imgur.com/QSjziKE.png)
 
@@ -16,15 +16,15 @@ Como desplegar la pagina paso por paso.
 
   ![Step3](https://imgur.com/dYYu0SV.png)
 
-4. `Abrimos XAMPP y iniciamos el servidor`
+4. `Abrimos XAMPP y iniciamos el servidor.`
 
   ![Step4](https://imgur.com/QLBxcG7.png)
 
-5. `Nos dirigimos a el siguiente directorio`
+5. `Nos dirigimos a el siguiente directorio.`
 
   ![Step5](https://imgur.com/fvRUuc3.png)
 
-6. `Abrimos PHPMyAdmin`
+6. `Abrimos PHPMyAdmin.`
 
   ![Step6](https://imgur.com/s2Uu9xm.png)
 
@@ -36,13 +36,13 @@ Como desplegar la pagina paso por paso.
 
  ![Step6](https://imgur.com/cfov4UG.png)
 
-8. `Una vez creado importamos la base de datos que se encuentra en la carpeta descargada anteriormente`
+8. `Una vez creado importamos la base de datos que se encuentra en la carpeta descargada anteriormente.`
 
  ![Step8a](https://imgur.com/XKUnB1H.png)
  ![Step8b](https://imgur.com/N2d1OR3.png)
  ![Step8c](https://imgur.com/jShQV0K.png)
 
-9. `Abrimos la aplicación dirigiéndonos al siguiente directorio`
+9. `Abrimos la aplicación dirigiéndonos al siguiente directorio.`
   ```
   http://localhost/Medsys-main/index.php
   ```
@@ -54,30 +54,30 @@ En este apartado se explicara al usuario común como utilizar las funcionalidade
 
 - ## `Crear usuario`
 Como crear un usuario dentro del sistema.
-> 1. - `Estando en el menú de inicio nos dirigimos a la pestaña de iniciar sesión`
+> 1. - `Estando en el menú de inicio nos dirigimos a la pestaña de iniciar sesión.`
 ![1](https://user-images.githubusercontent.com/56304084/202581746-f6e13ba1-8a4b-4af5-aa68-3880f3355a01.png)
 
-> 2. - `Entramos en Register`
+> 2. - `Entramos en Register.`
 ![Captura1](https://user-images.githubusercontent.com/56304084/202581954-20090ba8-d079-4346-a3fe-da2fcd8c73fa.PNG)
 
-> 3. - `Cargamos nuestros datos`
+> 3. - `Cargamos nuestros datos.`
 ![asdasdasdasd](https://user-images.githubusercontent.com/56304084/202582773-68c52f54-7a2b-4e64-bb17-30e4c52dd8e2.png)
 
-> 4. - `Y hecho esto podremos Iniciar Sesión`
+> 4. - `Y hecho esto podremos Iniciar Sesión.`
 
 - ## `Cargar Mascotas`
 Como registrar mascotas dentro del sistema.
 
-> 1. - `Iniciamos Sesión con el usuario anteriormente creado y nos dirigimos al apartado de mascotas` 
+> 1. - `Iniciamos Sesión con el usuario anteriormente creado y nos dirigimos al apartado de mascotas.` 
 ![asdasdasdas](https://user-images.githubusercontent.com/56304084/202584524-2c0f725c-4417-43ba-92ba-164ef153ee04.png)
 
-> 2. - `Dentro de este apartado seleccionamos la opción de ingresar mascotas`
+> 2. - `Dentro de este apartado seleccionamos la opción de ingresar mascotas.`
 ![a](https://user-images.githubusercontent.com/56304084/202584430-7d6a72cf-c3b5-4449-9e8e-2bfe44ac89b1.png)
 
-> 3. - `Añadimos los datos de nuestra mascota`
+> 3. - `Añadimos los datos de nuestra mascota.`
 ![4](https://user-images.githubusercontent.com/56304084/202584557-bea05874-d642-4f73-ab92-454adba87cd9.png)
 
-> 4. - `Y una vez confirmado tendremos a nuestra mascota registrada`
+> 4. - `Y una vez confirmado tendremos a nuestra mascota registrada.`
 ![asdasdasdxczxc](https://user-images.githubusercontent.com/56304084/202584573-785d7480-49ea-401e-b87e-ae3fda802219.png)
 
 - ## `Sacar Turno`
