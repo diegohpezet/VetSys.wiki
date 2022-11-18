@@ -344,6 +344,7 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 > 5. - `El turno entonces sera confirmado y asignado`
 ![5](https://user-images.githubusercontent.com/56304084/202596889-3115bc96-09d5-4101-961a-020da75b41a7.png)
 
+
 - ## `Editar Turnos`
 
 > 1. - `Nos dirigimos a la pestaña de editar turnos`
@@ -358,9 +359,15 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 > 4. - `El turno entonces sera actualizado`
 ![4](https://user-images.githubusercontent.com/56304084/202598702-d08519d1-2113-4b51-8e05-a4859aea6494.png)
 
-- ## ``
+- ## `Cargar Mascota`
 
-- ## ``
+ > 1. - ``
+
+ > 2. - ``
+
+ > 3. - ``
+
+- ## `Crear Fichas`
 
 # Extras
 
