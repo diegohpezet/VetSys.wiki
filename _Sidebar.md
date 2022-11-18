@@ -34,7 +34,7 @@
 
 ## 👥Manual de usuario👥 
 
- - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introducción)
+ - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#introducci%C3%B3n)
  - [Instalación](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalación)
  - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
     - [Crear usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#crear-usuario)
