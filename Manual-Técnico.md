@@ -362,12 +362,16 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 - ## `Cargar Datos de Mascota`
 
  > 1. - `Nos dirigimos a la pestaña de paciente.`
+![1](https://user-images.githubusercontent.com/56304084/202604431-f180522e-59b5-475b-8e72-7017d09936be.png)
 
  > 2. - `Seleccionamos el cliente/mascota al que se le cargaran los datos.`
+![2](https://user-images.githubusercontent.com/56304084/202604449-e731f7f6-20f3-4a3b-8e08-9041cd8ada6b.png)
 
  > 3. - `Ingresamos los datos correspondientes.`
+![3](https://user-images.githubusercontent.com/56304084/202604455-a26931b7-a089-42d4-a95d-b422d122a979.png)
 
  > 4. - `Se podra entonces visualizar los datos ingresados.`
+![4](https://user-images.githubusercontent.com/56304084/202604459-03fac84b-8912-4eae-a439-c34afa3c1b97.png)
 
 - ## `Crear Fichas`
 
