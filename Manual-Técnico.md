@@ -393,10 +393,10 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 - ## `Crear Mascota`
 
 > 1. - `Rellenamos con los datos correspondientes.`
-![1](https://user-images.githubusercontent.com/101751763/202610036-e0a9b994-3cf8-44a2-afab-5ac6287bb8bc.png)
+![1](https://user-images.githubusercontent.com/101751763/202613718-e12aaa82-0580-4c46-993c-5711930c17e4.png)
 
 > 2. - `Una ves cargada podemos visualizar la mascota.`
-![2](https://user-images.githubusercontent.com/101751763/202612949-e3dac7c0-fea7-4683-b5f1-888b6656b924.png)
+![2](https://user-images.githubusercontent.com/101751763/202613847-7cd5ca27-1b55-46b6-8dfb-ac4145d485d0.png)
 
 # Extras
 
