@@ -371,6 +371,18 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 
 - ## `Crear Fichas`
 
+> 1. - `Nos dirigimos a la pestaña de paciente.`
+
+> 2. - `Seleccionamos el cliente/mascota al que se le creara la ficha.`
+
+> 3. - `Ingresamos a Nueva Ficha.`
+
+> 4. - `Ingresamos los datos de la Ficha.`
+
+> 5. - `Se podra entonces visualizar la ficha creada.`
+
+
+
 # Extras
 
 En síntesis, el programa cuenta con las funciones necesarias para que funcione correctamente. A su vez, estas funciones están bien detalladas para que su edición sea lo más amena posible.
