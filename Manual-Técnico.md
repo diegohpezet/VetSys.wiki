@@ -359,13 +359,15 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 > 4. - `El turno entonces sera actualizado`
 ![4](https://user-images.githubusercontent.com/56304084/202598702-d08519d1-2113-4b51-8e05-a4859aea6494.png)
 
-- ## `Cargar Mascota`
+- ## `Cargar Datos de Mascota`
 
- > 1. - ``
+ > 1. - `Nos dirigimos a la pestaña de paciente.`
 
- > 2. - ``
+ > 2. - `Seleccionamos el cliente/mascota al que se le cargaran los datos.`
 
- > 3. - ``
+ > 3. - `Ingresamos los datos correspondientes.`
+
+ > 4. - `Se podra entonces visualizar los datos ingresados.`
 
 - ## `Crear Fichas`
 
