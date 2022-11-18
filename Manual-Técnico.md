@@ -376,14 +376,19 @@ Paso a paso del como desempeñar las funciones del administrador correctamente.
 - ## `Crear Fichas`
 
 > 1. - `Nos dirigimos a la pestaña de paciente.`
+![1](https://user-images.githubusercontent.com/56304084/202606124-a4667df7-e78c-478d-badc-1c38b9626aeb.png)
 
 > 2. - `Seleccionamos el cliente/mascota al que se le creara la ficha.`
+![2](https://user-images.githubusercontent.com/56304084/202606143-a4a7bf45-d78f-4b30-834d-9822640b4afc.png)
 
 > 3. - `Ingresamos a Nueva Ficha.`
+![asdasd](https://user-images.githubusercontent.com/56304084/202606246-f137b105-fe2d-41b4-9898-2a50a3328f64.png)
 
 > 4. - `Ingresamos los datos de la Ficha.`
+![4](https://user-images.githubusercontent.com/56304084/202606307-fb9cf9aa-baa9-45fd-b25f-0c53bde95461.png)
 
 > 5. - `Se podra entonces visualizar la ficha creada.`
+![Sin tasdasdasdasdítulo](https://user-images.githubusercontent.com/56304084/202606493-2399d814-2d1b-4eed-9278-50a0e184d1f6.png)
 
 
 
