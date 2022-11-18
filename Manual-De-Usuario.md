@@ -101,7 +101,10 @@ Como sacar turno dentro del sistema.
 
 - ## `Solicitar Cambio de fecha`
 
+> 1. - `En el menu principal seleccionamos la opcion de solicitar cambio.`
 
+> 2. - `Aplicamos los cambios deseados.`
 
+> 3. - `Y una vez hecho esto los cambios seran aplicados en la solicitud.`
 
 # Extras
