@@ -36,19 +36,19 @@
 
 ## 👥Manual de usuario👥 
 
- - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-T%C3%A9cnico#introducci%C3%B3n)
- - [Instalación](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalación)
- - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Uso)
+ - [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introducci%C3%B3n)
+ - [Instalación](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#instalaci%C3%B3n)
+ - [Uso](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#uso)
     - [Crear usuario](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#crear-usuario)
     - [Cargar Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#cargar-mascotas)
     - [Sacar Turno](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#sacar-turno)
     - [Ver Precios](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#ver-precios)
     - [Solicitar Cambio de fecha](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#solicitar-cambio-de-fecha)
- - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#Extras)
+ - [Extras](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#extras)
 
 ## 🛠Manual Técnico🛠 
 
-- [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#introducción)
+- [Introducción](https://github.com/diegohpezet/VetSys/wiki/Manual-De-Usuario#introducci%C3%B3n)
 - [Funciones](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#funciones)
   - [Turnos](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#turnos)
   - [Mascotas](https://github.com/diegohpezet/VetSys/wiki/Manual-Tecnico#mascotas)
