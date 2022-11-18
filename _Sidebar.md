@@ -30,7 +30,7 @@
   - [Operacional](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#operacional)
   - [Económica](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#econ%C3%B3mica)
 - [Necesidades del hardware y software](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#necesidades-del-hardware-y-software)
-- [Planeación y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administracion-del-proyecto#planeacion-y-control-de-actividades)
+- [Planeación y control de actividades](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#planeaci%C3%B3n-y-control-de-actividades)
 - [Programación de fechas y tiempos](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#programaci%C3%B3n-de-fechas-y-tiempos)
 - [Administración de los miembros del equipo de análisis de sistema](https://github.com/diegohpezet/VetSys/wiki/Administraci%C3%B3n-del-proyecto#administraci%C3%B3n-de-los-miembros-del-equipo-de-an%C3%A1lisis-de-sistema)
 
